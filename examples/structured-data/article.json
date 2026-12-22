@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": "https://iot.softbank.jp/blog/lte-cat1-bis-iot/",
+  "headline": "LTE Cat.1 bisとは？Cat.1・LTE-M・NB-IoTとの違いやIoT機器への採用ポイントを解説",
+  "image": [
+    "https://iot.softbank.jp/assets/images/blog/fig_blog-2026-0032_01-scaled.webp"
+  ],
+  "datePublished": "2026-11-25T10:00:00+09:00",
+  "dateModified": "2026-11-26T18:31:27+09:00",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "ソフトバンク IoT Magazine",
+      "url": "https://iot.softbank.jp/blog/"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "ソフトバンク株式会社",
+    "url": "https://www.softbank.jp/"
+  }
+}

@@ -1,0 +1,33 @@
+<section id="proof" lang="ja">
+<div class="head">
+<p class="eyebrow">ソースコード ／ テンプレートの直し ／ 根拠</p>
+<h2 class="title">根拠：横2560pxの画像が、そのまま出ている</h2>
+</div>
+<div class="body between">
+<div class="code">
+<p class="code-src">iot.softbank.jp/blog/rtk-positioning-explained/ のソース 106〜108行目（2026年12月23日 取得）</p>
+<p class="code-l">&lt;div class="c-blogSingle-mv"&gt;</p>
+<p class="code-l code-in">&lt;img src="/assets/images/blog/fig_blog-2026-0005_01<span class="code-hit">-scaled.webp</span>" alt="RTK方式とは？…"&gt;</p>
+<p class="code-l">&lt;/div&gt;</p>
+</div>
+<div class="grid3">
+<div class="card">
+<p class="card-k">このタグにない指定</p>
+<h3 class="card-h">出し分けの指定が1つもない</h3>
+<p class="card-p">画面に合う版を選ばせる<br>srcset・sizes がない。<br>width・height もない</p>
+</div>
+<div class="card">
+<p class="card-k">この1記事をスマホ幅375pxで開いて測った</p>
+<h3 class="card-h">要る幅の約4倍が届いている</h3>
+<p class="card-p">表示は323×215px。<br>届いたのは2560×1707px・472KB<br>要るのは横646px（密度2倍の画面）</p>
+</div>
+<div class="card">
+<p class="card-k">27記事の先頭の画像（12月23日 取得）</p>
+<h3 class="card-h">27本すべてが同じ書き方</h3>
+<p class="card-p">srcset があるのは0本。<br>10本が横2560px版、<br>17本が入れたままのファイル</p>
+</div>
+</div>
+</div>
+<p class="foot">SEO の課題と投稿のルール ｜ iot.softbank.jp ｜ 2026年12月22日に測定</p>
+<div class="pg"></div>
+</section>

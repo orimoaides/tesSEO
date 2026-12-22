@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "トップ",
+      "item": "https://iot.softbank.jp/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "IoT Magazine",
+      "item": "https://iot.softbank.jp/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "LTE Cat.1 bisとは？Cat.1・LTE-M・NB-IoTとの違いやIoT機器への採用ポイントを解説"
+    }
+  ]
+}

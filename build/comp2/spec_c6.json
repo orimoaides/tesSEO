@@ -1,0 +1,1 @@
+[{"width": 375, "height": 812, "dsf": 2, "mobile": true, "clipH": 480, "wait": 3000, "name": "tag_sakura", "url": "https://knowledge.sakura.ad.jp/52260/", "marks": [{"sel": "article a[href*=\"/tag\"]", "union": true, "label": "タグを押すと、同じタグの記事一覧へ", "place": "below", "fs": 14}], "padTop": 302}]

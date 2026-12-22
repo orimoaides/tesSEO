@@ -1,0 +1,32 @@
+<section id="img-pcsp" lang="ja">
+<div class="head">
+<p class="eyebrow">ソースコード ／ 画像の出し分け</p>
+<h2 class="title">スマホ用とPC用の画像を、2枚作る必要はない</h2>
+</div>
+<div class="body between">
+<div class="grid3">
+<div class="card">
+<div class="card-top"><p class="card-k">1 記事制作者</p></div>
+<h3 class="card-h">元の画像を1枚入れる</h3>
+<p class="card-p">横幅と容量を決まりに収めた<br>画像を、1枚だけ入れる<br>（横1600px・200KB以内は案）</p>
+</div>
+<div class="card">
+<div class="card-top"><p class="card-k">2 WordPress</p></div>
+<h3 class="card-h">幅の違う版を自動で作る</h3>
+<p class="card-p">標準の動き（公式文書）。<br>このサイトでも、1記事で<br>768・1024・1536px版を確かめた</p>
+</div>
+<div class="card">
+<div class="card-top"><p class="card-k">3 開発側</p></div>
+<h3 class="card-h">画面に合う版を出し分ける</h3>
+<p class="card-p">テンプレートに出し分けの指定<br>（srcset と sizes）を入れる。<br>どの版を使うかはブラウザが選ぶ</p>
+</div>
+</div>
+<div class="cols2" style="flex:none">
+<div class="step"><p class="step-k k-ink">2枚作るのは、構図を変えたいときだけ</p><p class="step-s">横長の図をスマホでは縦長にしたい、文字の多い図をスマホで<br>読める大きさにしたい、という場合です。<br>そのときは picture 要素で出し分けます。</p></div>
+<div class="step"><p class="step-k k-red">今のサイト（2026年12月22日、27記事）</p><p class="step-s">先頭の画像には、出し分けの指定も、幅と高さの指定も<br>ありません。本文の図のうち5枚は、PC表示用と<br>スマホ表示用に、同じファイルが2回書かれています。</p></div>
+</div>
+<p class="note">競合6サイトのうち、画面の幅で画像を出し分けているのは2サイトです。<br>入力欄が PC用とスマホ用に分かれているかは、管理画面を見ていないため分かりません。</p>
+</div>
+<p class="foot">SEO の課題と投稿のルール ｜ iot.softbank.jp ｜ 2026年12月22日に測定</p>
+<div class="pg"></div>
+</section>

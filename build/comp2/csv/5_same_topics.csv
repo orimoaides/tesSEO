@@ -1,0 +1,19 @@
+iot.softbank.jp の4記事と、同じ題材を扱うほかの記事を、同じ方法で数えた結果。ほかの記事は検索ツールで題材を調べて見つけたもので、Google の検索順位そのものではない。,,,,,,,,,
+,,,,,,,,,
+題材,媒体,URL,本文の文字数,中見出し h2,小見出し h3,本文の図,表,記事のデータ（構造化データ）,補足
+LTE Cat.1 bis,iot.softbank.jp,https://iot.softbank.jp/blog/lte-cat1-bis-iot/,4220,5,8,4,1,なし,
+LTE Cat.1 bis,IIJ エンジニアブログ,https://eng-blog.iij.ad.jp/archives/25097,4199,5,0,2,1,なし,
+LTE Cat.1 bis,Quectel（日本語）,https://www.quectel.com/ja/2023/07/27/what-is-lte-cat-1-bis,,,,,,,ページが見つからなかった（404）ため除外
+RTK,iot.softbank.jp,https://iot.softbank.jp/blog/rtk-positioning-explained/,2843,3,1,3,0,なし,
+RTK,ソフトバンク ビジネスブログ,https://www.softbank.jp/business/content/blog/202009/rtk-gps,,5,5,2,0,BreadcrumbList・WebPage・Corporation・BlogPosting,同じ会社の別の媒体。下に送ると続きが読み込まれる作りで、全文の文字数は取れなかった。
+RTK,クボタ 営農情報,https://agriculture.kubota.co.jp/agriinfo/news/post_43554.html,,,,,,,本文の範囲を自動で決められず、文字数が不確かなため除外
+RTK,Artec 3D,https://www.artec3d.com/ja/learning-center/how-does-rtk-work,7738,11,8,7,0,Article・BreadcrumbList,
+AIカメラ,iot.softbank.jp,https://iot.softbank.jp/blog/ai-camera-what-is/,3030,5,10,1,1,なし,
+AIカメラ,ソフトバンク ビジネスブログ,https://www.softbank.jp/business/content/blog/202311/what-is-ai-camera,,5,7,1,1,BreadcrumbList・WebPage・Corporation・BlogPosting,同じ会社の別の媒体。下に送ると続きが読み込まれる作りで、全文の文字数は取れなかった。
+AIカメラ,ドコモビジネス IoTコラム,https://www.ntt.com/business/lp/iot/column/ai-camera.html,10821,11,36,8,2,FAQPage,
+AIカメラ,ALSOK,https://www.alsok.co.jp/corporate/recommend/ai-camera.html,6632,8,9,3,3,Organization,
+AIカメラ,キヤノン,https://canon.jp/biz/trend/nvs-ai-camera,6826,10,14,20,1,なし,
+カスハラ対策の義務化,iot.softbank.jp,https://iot.softbank.jp/blog/customer-harassment-mandatory-measures/,2397,5,5,2,0,なし,
+カスハラ対策の義務化,SmartHR Mag.,https://mag.smarthr.jp/hr/labor/kasuhara-taisakugimuka/,10571,8,19,6,3,Article・BreadcrumbList・FAQPage,
+カスハラ対策の義務化,ドコモビジネス,https://www.ntt.com/bizon/customer-harassment-policy.html,11261,7,12,11,2,BreadcrumbList・Article,
+カスハラ対策の義務化,LINE WORKS,https://line-works.com/roger/column/customer-harassment-law/,9353,10,28,0,3,WebPage・ImageObject・BreadcrumbList・WebSite・Organization・FAQPage,

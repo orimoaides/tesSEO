@@ -1,0 +1,281 @@
+[
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "date_iot",
+  "url": "https://iot.softbank.jp/blog/lte-cat1-bis-iot/",
+  "marks": [
+   {
+    "sel": ".c-blogSingle--date",
+    "label": "日付だけ。ラベルがない",
+    "place": "below",
+    "fs": 14
+   }
+  ],
+  "padTop": 170
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "date_sakura",
+  "url": "https://knowledge.sakura.ad.jp/52260/",
+  "marks": [
+   {
+    "text": "公開日",
+    "label": "「公開日」と書いてある",
+    "place": "below",
+    "fs": 14
+   }
+  ],
+  "padTop": 170
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "date_liskul",
+  "url": "https://liskul.com/iiot-140532",
+  "marks": [
+   {
+    "text": "最終更新日",
+    "label": "「最終更新日」と書いてある",
+    "place": "below",
+    "fs": 14
+   }
+  ],
+  "padTop": 170
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "date_soracom",
+  "url": "https://blog.soracom.com/ja-jp/2026/09/14/iot-sim-transfer-communication-impact/",
+  "marks": [
+   {
+    "text": "投稿日",
+    "label": "「投稿日」と書いてある",
+    "place": "below",
+    "fs": 14
+   }
+  ],
+  "padTop": 170
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "date_smarthr",
+  "url": "https://mag.smarthr.jp/hr/labor/kasuhara-taisakugimuka/",
+  "marks": [
+   {
+    "text": "公開日",
+    "label": "「公開日」と書いてある",
+    "place": "below",
+    "fs": 14
+   }
+  ],
+  "padTop": 170
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "rel_iot",
+  "url": "https://iot.softbank.jp/blog/lte-cat1-bis-iot/",
+  "scrollSel": ".c-blogSingle-pagination",
+  "marks": [
+   {
+    "sel": ".c-blogSingle-pagination",
+    "label": "前の記事・次の記事だけ",
+    "fs": 14,
+    "pad": 2
+   }
+  ],
+  "padTop": 60
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "rel_soracom",
+  "url": "https://blog.soracom.com/ja-jp/2026/09/14/iot-sim-transfer-communication-impact/",
+  "scrollText": "^関連記事",
+  "marks": [
+   {
+    "text": "^関連記事$",
+    "label": "内容が近い記事への欄",
+    "fs": 14,
+    "place": "right"
+   }
+  ],
+  "padTop": 50
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "rel_smarthr",
+  "url": "https://mag.smarthr.jp/hr/labor/kasuhara-taisakugimuka/",
+  "scrollText": "^おすすめ記事",
+  "marks": [
+   {
+    "text": "^おすすめ記事$",
+    "label": "おすすめ記事の欄",
+    "fs": 14,
+    "place": "right"
+   }
+  ],
+  "padTop": 50
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "rel_kddi",
+  "url": "https://biz.kddi.com/content/column/smartwork/what-is-drone/",
+  "scrollText": "^関連記事",
+  "marks": [
+   {
+    "text": "^関連記事$",
+    "label": "関連記事の欄",
+    "fs": 14,
+    "place": "right"
+   }
+  ],
+  "padTop": 50
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "rel_liskul",
+  "url": "https://liskul.com/iiot-140532",
+  "scrollText": "^あわせて読みたい",
+  "marks": [
+   {
+    "text": "^あわせて読みたい記事$",
+    "label": "あわせて読みたい記事の欄",
+    "fs": 14,
+    "place": "below"
+   }
+  ],
+  "padTop": 50
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "tag_iot",
+  "url": "https://iot.softbank.jp/blog/lte-cat1-bis-iot/",
+  "marks": [
+   {
+    "sel": ".c-blogSingle--category",
+    "label": "カテゴリ名（押せない）",
+    "fs": 14
+   },
+   {
+    "sel": ".c-blogSingle-tags",
+    "label": "タグ（押せない）",
+    "place": "below",
+    "fs": 14
+   }
+  ],
+  "padTop": 170
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "tag_sakura",
+  "url": "https://knowledge.sakura.ad.jp/52260/",
+  "marks": [
+   {
+    "sel": "article a[href*=\"/tag\"]",
+    "union": true,
+    "label": "タグを押すと、同じタグの記事一覧へ",
+    "place": "below",
+    "fs": 14
+   }
+  ],
+  "padTop": 170
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "tag_soracom",
+  "url": "https://blog.soracom.com/ja-jp/2026/09/14/iot-sim-transfer-communication-impact/",
+  "marks": [
+   {
+    "sel": "article a[href*=\"/category/\"]",
+    "union": true,
+    "label": "カテゴリ名を押すと、記事一覧へ",
+    "place": "below",
+    "fs": 14
+   }
+  ],
+  "padTop": 170
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "tag_smarthr",
+  "url": "https://mag.smarthr.jp/hr/labor/kasuhara-taisakugimuka/",
+  "marks": [
+   {
+    "sel": "article a[href*=\"/tag\"]",
+    "union": true,
+    "label": "タグを押すと、記事一覧へ",
+    "place": "below",
+    "fs": 14
+   }
+  ],
+  "padTop": 170
+ }
+]

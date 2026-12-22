@@ -1,0 +1,3196 @@
+{
+ "sites": {
+  "iot.softbank.jp": {
+   "n": 27,
+   "ld_article": 0,
+   "ld_types": [],
+   "ld_published": 0,
+   "ld_modified": 0,
+   "ld_author": 0,
+   "ld_author_types": [],
+   "ld_image": 0,
+   "ld_publisher": 0,
+   "ld_bread": 0,
+   "ld_bread_how": [],
+   "ld_faq": 0,
+   "ld_all_types": [],
+   "date_label": 1,
+   "date_labels": [
+    "公開日"
+   ],
+   "date_text": 27,
+   "time_el": 0,
+   "bread": 27,
+   "related": 0,
+   "related_heads": [],
+   "cattag": 1,
+   "toc": 27,
+   "h1_one": 27,
+   "title_has_h1": 11,
+   "title_len": {
+    "med": 61,
+    "min": 53,
+    "max": 72,
+    "text": "61文字（53〜72）"
+   },
+   "desc_has": 27,
+   "desc_len": {
+    "med": 122,
+    "min": 95,
+    "max": 316,
+    "text": "122文字（95〜316）"
+   },
+   "desc_over160": 10,
+   "canonical_self": 27,
+   "canonical_has": 27,
+   "og_image": 27,
+   "tw_card": 27,
+   "feed": 0,
+   "lang_ja": 27,
+   "words": {
+    "med": 3116,
+    "min": 1671,
+    "max": 5778,
+    "text": "3,116文字（1,671〜5,778）"
+   },
+   "h2": {
+    "med": 6,
+    "min": 3,
+    "max": 10,
+    "text": "6個（3〜10）"
+   },
+   "h3": {
+    "med": 3,
+    "min": 0,
+    "max": 17,
+    "text": "3個（0〜17）"
+   },
+   "imgs": {
+    "med": 2,
+    "min": 1,
+    "max": 4,
+    "text": "2枚（1〜4）"
+   },
+   "tables_any": 10,
+   "faq_head": 0,
+   "summary_head": 14,
+   "links_internal": {
+    "med": 2,
+    "min": 0,
+    "max": 6,
+    "text": "2本（0〜6）"
+   },
+   "links_external": {
+    "med": 0,
+    "min": 0,
+    "max": 7,
+    "text": "0本（0〜7）"
+   },
+   "cta_any": 7,
+   "img_total": 62,
+   "img_alt_empty": 17,
+   "img_wh": 10,
+   "img_srcset": 0,
+   "img_lazy": 1,
+   "hero_n": 27,
+   "hero_fileW": {
+    "med": 1536,
+    "min": 1536,
+    "max": 2560,
+    "text": "1,536px（1,536〜2,560）"
+   },
+   "hero_ratio": {
+    "med": 2.3777089783281733,
+    "min": 2.3777089783281733,
+    "max": 3.9628482972136223,
+    "text": "2.4倍（2.4〜4.0）"
+   },
+   "hero_kb": {
+    "med": 119595,
+    "min": 27326,
+    "max": 1669967,
+    "text": "120KB（27〜1,670）"
+   },
+   "hero_fmt": [
+    "webp"
+   ],
+   "hero_wh": 0,
+   "hero_srcset": 0,
+   "hero_lazy": 0,
+   "hero_prio": 0,
+   "kb_early": {
+    "med": 3533235,
+    "min": 2941343,
+    "max": 7732931,
+    "text": "3,533KB（2,941〜7,733）"
+   },
+   "kb_all": {
+    "med": 3533255,
+    "min": 3005764,
+    "max": 7732951,
+    "text": "3,533KB（3,006〜7,733）"
+   },
+   "req_early": {
+    "med": 80,
+    "min": 73,
+    "max": 85,
+    "text": "80個（73〜85）"
+   },
+   "img_kb": {
+    "med": 701718,
+    "min": 199512,
+    "max": 4999493,
+    "text": "702KB（200〜4,999）"
+   },
+   "js_kb": {
+    "med": 693183,
+    "min": 692998,
+    "max": 693835,
+    "text": "693KB（693〜694）"
+   },
+   "third": {
+    "med": 41,
+    "min": 37,
+    "max": 46,
+    "text": "41個（37〜46）"
+   },
+   "dom": {
+    "med": 600,
+    "min": 516,
+    "max": 807,
+    "text": "600個（516〜807）"
+   },
+   "proto": [
+    "h2"
+   ],
+   "enc": [
+    "なし"
+   ],
+   "root_how": [
+    "サイトごとの指定"
+   ],
+   "status": [
+    200
+   ],
+   "redir": 0,
+   "font": [
+    "14px"
+   ],
+   "hero_over200": 12,
+   "xhr_kb": {
+    "med": 780652,
+    "min": 780373,
+    "max": 781057,
+    "text": "781KB（780〜781）"
+   },
+   "font_kb": {
+    "med": 869413,
+    "min": 785108,
+    "max": 1046294,
+    "text": "869KB（785〜1,046）"
+   },
+   "css_kb": {
+    "med": 363816,
+    "min": 363726,
+    "max": 371491,
+    "text": "364KB（364〜371）"
+   },
+   "tables_n": {
+    "med": 0,
+    "min": 0,
+    "max": 3,
+    "text": "0個（0〜3）"
+   }
+  },
+  "SORACOM": {
+   "n": 10,
+   "ld_article": 10,
+   "ld_types": [
+    "Article"
+   ],
+   "ld_published": 10,
+   "ld_modified": 10,
+   "ld_author": 10,
+   "ld_author_types": [
+    "?"
+   ],
+   "ld_image": 10,
+   "ld_publisher": 10,
+   "ld_bread": 10,
+   "ld_bread_how": [
+    "JSON-LD"
+   ],
+   "ld_faq": 0,
+   "ld_all_types": [
+    "Article",
+    "BlogPosting",
+    "BreadcrumbList",
+    "ImageObject",
+    "Organization",
+    "Person",
+    "WebPage",
+    "WebSite"
+   ],
+   "date_label": 10,
+   "date_labels": [
+    "投稿日"
+   ],
+   "date_text": 10,
+   "time_el": 10,
+   "bread": 0,
+   "related": 10,
+   "related_heads": [
+    "人気記事ランキング",
+    "関連記事"
+   ],
+   "cattag": 10,
+   "toc": 0,
+   "h1_one": 10,
+   "title_has_h1": 10,
+   "title_len": {
+    "med": 71.0,
+    "min": 29,
+    "max": 75,
+    "text": "71文字（29〜75）"
+   },
+   "desc_has": 10,
+   "desc_len": {
+    "med": 54.5,
+    "min": 21,
+    "max": 78,
+    "text": "54文字（21〜78）"
+   },
+   "desc_over160": 0,
+   "canonical_self": 10,
+   "canonical_has": 10,
+   "og_image": 10,
+   "tw_card": 10,
+   "feed": 0,
+   "lang_ja": 10,
+   "words": {
+    "med": 3788.5,
+    "min": 2008,
+    "max": 6887,
+    "text": "3,788文字（2,008〜6,887）"
+   },
+   "h2": {
+    "med": 3.5,
+    "min": 0,
+    "max": 5,
+    "text": "4個（0〜5）"
+   },
+   "h3": {
+    "med": 3.5,
+    "min": 0,
+    "max": 9,
+    "text": "4個（0〜9）"
+   },
+   "imgs": {
+    "med": 3.5,
+    "min": 0,
+    "max": 19,
+    "text": "4枚（0〜19）"
+   },
+   "tables_any": 4,
+   "faq_head": 0,
+   "summary_head": 5,
+   "links_internal": {
+    "med": 5.0,
+    "min": 1,
+    "max": 15,
+    "text": "5本（1〜15）"
+   },
+   "links_external": {
+    "med": 5.5,
+    "min": 1,
+    "max": 17,
+    "text": "6本（1〜17）"
+   },
+   "cta_any": 2,
+   "img_total": 52,
+   "img_alt_empty": 52,
+   "img_wh": 52,
+   "img_srcset": 52,
+   "img_lazy": 31,
+   "hero_n": 7,
+   "hero_fileW": {
+    "med": 768,
+    "min": 355,
+    "max": 768,
+    "text": "768px（355〜768）"
+   },
+   "hero_ratio": {
+    "med": 1.2113564668769716,
+    "min": 0.5599369085173501,
+    "max": 1.2113564668769716,
+    "text": "1.2倍（0.6〜1.2）"
+   },
+   "hero_kb": {
+    "med": 66713,
+    "min": 16318,
+    "max": 93465,
+    "text": "67KB（16〜93）"
+   },
+   "hero_fmt": [
+    "jpeg",
+    "png"
+   ],
+   "hero_wh": 7,
+   "hero_srcset": 7,
+   "hero_lazy": 0,
+   "hero_prio": 0,
+   "kb_early": {
+    "med": 2022183.5,
+    "min": 1775958,
+    "max": 2935943,
+    "text": "2,022KB（1,776〜2,936）"
+   },
+   "kb_all": {
+    "med": 3222278.5,
+    "min": 2645345,
+    "max": 5614884,
+    "text": "3,222KB（2,645〜5,615）"
+   },
+   "req_early": {
+    "med": 67.0,
+    "min": 66,
+    "max": 69,
+    "text": "67個（66〜69）"
+   },
+   "img_kb": {
+    "med": 464061.0,
+    "min": 217643,
+    "max": 1375933,
+    "text": "464KB（218〜1,376）"
+   },
+   "js_kb": {
+    "med": 1457868.0,
+    "min": 1457824,
+    "max": 1458523,
+    "text": "1,458KB（1,458〜1,459）"
+   },
+   "third": {
+    "med": 8.0,
+    "min": 8,
+    "max": 10,
+    "text": "8個（8〜10）"
+   },
+   "dom": {
+    "med": 680.5,
+    "min": 608,
+    "max": 800,
+    "text": "680個（608〜800）"
+   },
+   "proto": [
+    "h2"
+   ],
+   "enc": [
+    "gzip"
+   ],
+   "root_how": [
+    "h1 を含む article／main"
+   ],
+   "status": [
+    200
+   ],
+   "redir": 0,
+   "font": [
+    "15.2px"
+   ],
+   "hero_over200": 0,
+   "xhr_kb": {
+    "med": 0.0,
+    "min": 0,
+    "max": 556,
+    "text": "0KB（0〜1）"
+   },
+   "font_kb": {
+    "med": 2249.0,
+    "min": 2248,
+    "max": 2250,
+    "text": "2KB（2〜2）"
+   },
+   "css_kb": {
+    "med": 68032.0,
+    "min": 68026,
+    "max": 68039,
+    "text": "68KB（68〜68）"
+   },
+   "tables_n": {
+    "med": 0.0,
+    "min": 0,
+    "max": 1,
+    "text": "0個（0〜1）"
+   }
+  },
+  "KDDI": {
+   "n": 10,
+   "ld_article": 10,
+   "ld_types": [
+    "Article"
+   ],
+   "ld_published": 10,
+   "ld_modified": 0,
+   "ld_author": 10,
+   "ld_author_types": [
+    "Organization"
+   ],
+   "ld_image": 10,
+   "ld_publisher": 10,
+   "ld_bread": 10,
+   "ld_bread_how": [
+    "microdata"
+   ],
+   "ld_faq": 0,
+   "ld_all_types": [
+    "Article"
+   ],
+   "date_label": 1,
+   "date_labels": [
+    "更新日"
+   ],
+   "date_text": 3,
+   "time_el": 0,
+   "bread": 10,
+   "related": 9,
+   "related_heads": [
+    "関連記事"
+   ],
+   "cattag": 10,
+   "toc": 9,
+   "h1_one": 10,
+   "title_has_h1": 9,
+   "title_len": {
+    "med": 52.5,
+    "min": 41,
+    "max": 77,
+    "text": "52文字（41〜77）"
+   },
+   "desc_has": 10,
+   "desc_len": {
+    "med": 108.5,
+    "min": 39,
+    "max": 128,
+    "text": "108文字（39〜128）"
+   },
+   "desc_over160": 0,
+   "canonical_self": 10,
+   "canonical_has": 10,
+   "og_image": 10,
+   "tw_card": 0,
+   "feed": 0,
+   "lang_ja": 10,
+   "words": {
+    "med": 4038.5,
+    "min": 967,
+    "max": 10479,
+    "text": "4,038文字（967〜10,479）"
+   },
+   "h2": {
+    "med": 6.5,
+    "min": 0,
+    "max": 11,
+    "text": "6個（0〜11）"
+   },
+   "h3": {
+    "med": 6.5,
+    "min": 0,
+    "max": 16,
+    "text": "6個（0〜16）"
+   },
+   "imgs": {
+    "med": 6.5,
+    "min": 0,
+    "max": 19,
+    "text": "6枚（0〜19）"
+   },
+   "tables_any": 9,
+   "faq_head": 0,
+   "summary_head": 2,
+   "links_internal": {
+    "med": 6.5,
+    "min": 0,
+    "max": 21,
+    "text": "6本（0〜21）"
+   },
+   "links_external": {
+    "med": 1.0,
+    "min": 0,
+    "max": 14,
+    "text": "1本（0〜14）"
+   },
+   "cta_any": 3,
+   "img_total": 73,
+   "img_alt_empty": 18,
+   "img_wh": 73,
+   "img_srcset": 64,
+   "img_lazy": 64,
+   "hero_n": 9,
+   "hero_fileW": {
+    "med": 2880,
+    "min": 2880,
+    "max": 2880,
+    "text": "2,880px（2,880〜2,880）"
+   },
+   "hero_ratio": {
+    "med": 3.84,
+    "min": 3.84,
+    "max": 3.84,
+    "text": "3.8倍（3.8〜3.8）"
+   },
+   "hero_kb": {
+    "med": 121084,
+    "min": 47120,
+    "max": 723396,
+    "text": "121KB（47〜723）"
+   },
+   "hero_fmt": [
+    "avif"
+   ],
+   "hero_wh": 9,
+   "hero_srcset": 0,
+   "hero_lazy": 0,
+   "hero_prio": 0,
+   "kb_early": {
+    "med": 4413398.0,
+    "min": 3867282,
+    "max": 4942984,
+    "text": "4,413KB（3,867〜4,943）"
+   },
+   "kb_all": {
+    "med": 4990410.0,
+    "min": 4398012,
+    "max": 6810181,
+    "text": "4,990KB（4,398〜6,810）"
+   },
+   "req_early": {
+    "med": 176.0,
+    "min": 162,
+    "max": 188,
+    "text": "176個（162〜188）"
+   },
+   "img_kb": {
+    "med": 808114.0,
+    "min": 285916,
+    "max": 1042700,
+    "text": "808KB（286〜1,043）"
+   },
+   "js_kb": {
+    "med": 2258027.5,
+    "min": 2256722,
+    "max": 2259257,
+    "text": "2,258KB（2,257〜2,259）"
+   },
+   "third": {
+    "med": 156.0,
+    "min": 143,
+    "max": 166,
+    "text": "156個（143〜166）"
+   },
+   "dom": {
+    "med": 2401.0,
+    "min": 1131,
+    "max": 5693,
+    "text": "2,401個（1,131〜5,693）"
+   },
+   "proto": [
+    "h2"
+   ],
+   "enc": [
+    "gzip"
+   ],
+   "root_how": [
+    "h1 から上にたどり、文字の6割を含む入れ物",
+    "長い段落の8割を含む入れ物"
+   ],
+   "status": [
+    200
+   ],
+   "redir": 0,
+   "font": [
+    "16px"
+   ],
+   "hero_over200": 4,
+   "xhr_kb": {
+    "med": 146272.0,
+    "min": 144934,
+    "max": 149755,
+    "text": "146KB（145〜150）"
+   },
+   "font_kb": {
+    "med": 972060.0,
+    "min": 742341,
+    "max": 1233507,
+    "text": "972KB（742〜1,234）"
+   },
+   "css_kb": {
+    "med": 266542.5,
+    "min": 266530,
+    "max": 267226,
+    "text": "267KB（267〜267）"
+   },
+   "tables_n": {
+    "med": 1.0,
+    "min": 0,
+    "max": 2,
+    "text": "1個（0〜2）"
+   }
+  },
+  "ドコモビジネス": {
+   "n": 10,
+   "ld_article": 10,
+   "ld_types": [
+    "Article"
+   ],
+   "ld_published": 10,
+   "ld_modified": 10,
+   "ld_author": 10,
+   "ld_author_types": [
+    "Organization"
+   ],
+   "ld_image": 10,
+   "ld_publisher": 10,
+   "ld_bread": 10,
+   "ld_bread_how": [
+    "JSON-LD"
+   ],
+   "ld_faq": 7,
+   "ld_all_types": [
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+   ],
+   "date_label": 0,
+   "date_labels": [],
+   "date_text": 10,
+   "time_el": 0,
+   "bread": 10,
+   "related": 10,
+   "related_heads": [
+    "あわせて読みたい記事",
+    "あわせて読みたい記事（オフィスアプリ）",
+    "あわせて読みたい記事（生成AI）",
+    "関連記事"
+   ],
+   "cattag": 10,
+   "toc": 10,
+   "h1_one": 10,
+   "title_has_h1": 8,
+   "title_len": {
+    "med": 103.0,
+    "min": 75,
+    "max": 143,
+    "text": "103文字（75〜143）"
+   },
+   "desc_has": 10,
+   "desc_len": {
+    "med": 119.0,
+    "min": 98,
+    "max": 191,
+    "text": "119文字（98〜191）"
+   },
+   "desc_over160": 1,
+   "canonical_self": 10,
+   "canonical_has": 10,
+   "og_image": 0,
+   "tw_card": 0,
+   "feed": 0,
+   "lang_ja": 10,
+   "words": {
+    "med": 14835.0,
+    "min": 1955,
+    "max": 37645,
+    "text": "14,835文字（1,955〜37,645）"
+   },
+   "h2": {
+    "med": 7.5,
+    "min": 3,
+    "max": 11,
+    "text": "8個（3〜11）"
+   },
+   "h3": {
+    "med": 20.0,
+    "min": 1,
+    "max": 33,
+    "text": "20個（1〜33）"
+   },
+   "imgs": {
+    "med": 4.5,
+    "min": 2,
+    "max": 10,
+    "text": "4枚（2〜10）"
+   },
+   "tables_any": 8,
+   "faq_head": 7,
+   "summary_head": 7,
+   "links_internal": {
+    "med": 24.5,
+    "min": 9,
+    "max": 68,
+    "text": "24本（9〜68）"
+   },
+   "links_external": {
+    "med": 9.0,
+    "min": 0,
+    "max": 42,
+    "text": "9本（0〜42）"
+   },
+   "cta_any": 2,
+   "img_total": 50,
+   "img_alt_empty": 23,
+   "img_wh": 1,
+   "img_srcset": 0,
+   "img_lazy": 1,
+   "hero_n": 10,
+   "hero_fileW": {
+    "med": 1200.0,
+    "min": 1196,
+    "max": 5000,
+    "text": "1,200px（1,196〜5,000）"
+   },
+   "hero_ratio": {
+    "med": 1.6,
+    "min": 1.5946666666666667,
+    "max": 6.666666666666667,
+    "text": "1.6倍（1.6〜6.7）"
+   },
+   "hero_kb": {
+    "med": 119994.0,
+    "min": 23365,
+    "max": 519999,
+    "text": "120KB（23〜520）"
+   },
+   "hero_fmt": [
+    "avif",
+    "png",
+    "webp"
+   ],
+   "hero_wh": 0,
+   "hero_srcset": 0,
+   "hero_lazy": 0,
+   "hero_prio": 0,
+   "kb_early": {
+    "med": 13241151.0,
+    "min": 12207663,
+    "max": 13946015,
+    "text": "13,241KB（12,208〜13,946）"
+   },
+   "kb_all": {
+    "med": 13422537.5,
+    "min": 12389904,
+    "max": 14143185,
+    "text": "13,423KB（12,390〜14,143）"
+   },
+   "req_early": {
+    "med": 587.5,
+    "min": 565,
+    "max": 597,
+    "text": "588個（565〜597）"
+   },
+   "img_kb": {
+    "med": 1628248.0,
+    "min": 698132,
+    "max": 2289784,
+    "text": "1,628KB（698〜2,290）"
+   },
+   "js_kb": {
+    "med": 9738266.5,
+    "min": 9606773,
+    "max": 9901887,
+    "text": "9,738KB（9,607〜9,902）"
+   },
+   "third": {
+    "med": 485.0,
+    "min": 468,
+    "max": 497,
+    "text": "485個（468〜497）"
+   },
+   "dom": {
+    "med": 2712.5,
+    "min": 2244,
+    "max": 3533,
+    "text": "2,712個（2,244〜3,533）"
+   },
+   "proto": [
+    "h2"
+   ],
+   "enc": [
+    "gzip"
+   ],
+   "root_how": [
+    "h1 を含む article／main"
+   ],
+   "status": [
+    200
+   ],
+   "redir": 0,
+   "font": [
+    "14px"
+   ],
+   "hero_over200": 3,
+   "xhr_kb": {
+    "med": 156839.5,
+    "min": 156555,
+    "max": 162165,
+    "text": "157KB（157〜162）"
+   },
+   "font_kb": {
+    "med": 1376018.5,
+    "min": 1283445,
+    "max": 1761448,
+    "text": "1,376KB（1,283〜1,761）"
+   },
+   "css_kb": {
+    "med": 200717.5,
+    "min": 196466,
+    "max": 208471,
+    "text": "201KB（196〜208）"
+   },
+   "tables_n": {
+    "med": 2.0,
+    "min": 0,
+    "max": 7,
+    "text": "2個（0〜7）"
+   }
+  },
+  "ドコモビジネス IoTコラム": {
+   "n": 10,
+   "ld_article": 0,
+   "ld_types": [],
+   "ld_published": 0,
+   "ld_modified": 0,
+   "ld_author": 0,
+   "ld_author_types": [],
+   "ld_image": 0,
+   "ld_publisher": 0,
+   "ld_bread": 0,
+   "ld_bread_how": [],
+   "ld_faq": 3,
+   "ld_all_types": [
+    "FAQPage"
+   ],
+   "date_label": 0,
+   "date_labels": [],
+   "date_text": 2,
+   "time_el": 0,
+   "bread": 0,
+   "related": 10,
+   "related_heads": [
+    "おすすめ記事",
+    "関連リンク",
+    "関連記事"
+   ],
+   "cattag": 2,
+   "toc": 10,
+   "h1_one": 10,
+   "title_has_h1": 10,
+   "title_len": {
+    "med": 29.5,
+    "min": 21,
+    "max": 42,
+    "text": "30文字（21〜42）"
+   },
+   "desc_has": 10,
+   "desc_len": {
+    "med": 119.5,
+    "min": 59,
+    "max": 159,
+    "text": "120文字（59〜159）"
+   },
+   "desc_over160": 0,
+   "canonical_self": 10,
+   "canonical_has": 10,
+   "og_image": 10,
+   "tw_card": 10,
+   "feed": 0,
+   "lang_ja": 10,
+   "words": {
+    "med": 8502.0,
+    "min": 4675,
+    "max": 11043,
+    "text": "8,502文字（4,675〜11,043）"
+   },
+   "h2": {
+    "med": 10.0,
+    "min": 5,
+    "max": 12,
+    "text": "10個（5〜12）"
+   },
+   "h3": {
+    "med": 14.0,
+    "min": 2,
+    "max": 20,
+    "text": "14個（2〜20）"
+   },
+   "imgs": {
+    "med": 5.0,
+    "min": 0,
+    "max": 16,
+    "text": "5枚（0〜16）"
+   },
+   "tables_any": 5,
+   "faq_head": 6,
+   "summary_head": 6,
+   "links_internal": {
+    "med": 7.5,
+    "min": 1,
+    "max": 17,
+    "text": "8本（1〜17）"
+   },
+   "links_external": {
+    "med": 0.0,
+    "min": 0,
+    "max": 10,
+    "text": "0本（0〜10）"
+   },
+   "cta_any": 1,
+   "img_total": 59,
+   "img_alt_empty": 30,
+   "img_wh": 0,
+   "img_srcset": 18,
+   "img_lazy": 1,
+   "hero_n": 9,
+   "hero_fileW": {
+    "med": 1260,
+    "min": 751,
+    "max": 1945,
+    "text": "1,260px（751〜1,945）"
+   },
+   "hero_ratio": {
+    "med": 2.0930232558139537,
+    "min": 1.0013333333333334,
+    "max": 3.2308970099667773,
+    "text": "2.1倍（1.0〜3.2）"
+   },
+   "hero_kb": {
+    "med": 51878,
+    "min": 21522,
+    "max": 125154,
+    "text": "52KB（22〜125）"
+   },
+   "hero_fmt": [
+    "avif",
+    "webp"
+   ],
+   "hero_wh": 0,
+   "hero_srcset": 3,
+   "hero_lazy": 1,
+   "hero_prio": 0,
+   "kb_early": {
+    "med": 14647328.0,
+    "min": 14387080,
+    "max": 14969897,
+    "text": "14,647KB（14,387〜14,970）"
+   },
+   "kb_all": {
+    "med": 14713502.0,
+    "min": 14567833,
+    "max": 15150543,
+    "text": "14,714KB（14,568〜15,151）"
+   },
+   "req_early": {
+    "med": 684.5,
+    "min": 678,
+    "max": 732,
+    "text": "684個（678〜732）"
+   },
+   "img_kb": {
+    "med": 971270.0,
+    "min": 832993,
+    "max": 1408070,
+    "text": "971KB（833〜1,408）"
+   },
+   "js_kb": {
+    "med": 13081740.5,
+    "min": 13075309,
+    "max": 13263338,
+    "text": "13,082KB（13,075〜13,263）"
+   },
+   "third": {
+    "med": 575.5,
+    "min": 571,
+    "max": 631,
+    "text": "576個（571〜631）"
+   },
+   "dom": {
+    "med": 1191.5,
+    "min": 1025,
+    "max": 1352,
+    "text": "1,192個（1,025〜1,352）"
+   },
+   "proto": [
+    "h2"
+   ],
+   "enc": [
+    "gzip"
+   ],
+   "root_how": [
+    "長い段落の8割を含む入れ物"
+   ],
+   "status": [
+    200
+   ],
+   "redir": 0,
+   "font": [
+    "10px",
+    "12px",
+    "14px"
+   ],
+   "hero_over200": 0,
+   "xhr_kb": {
+    "med": 240240.0,
+    "min": 240182,
+    "max": 243394,
+    "text": "240KB（240〜243）"
+   },
+   "font_kb": {
+    "med": 0.0,
+    "min": 0,
+    "max": 0,
+    "text": "0KB（0〜0）"
+   },
+   "css_kb": {
+    "med": 214508.0,
+    "min": 213097,
+    "max": 218986,
+    "text": "215KB（213〜219）"
+   },
+   "tables_n": {
+    "med": 1.0,
+    "min": 0,
+    "max": 8,
+    "text": "1個（0〜8）"
+   }
+  },
+  "MEEQ コラム": {
+   "n": 10,
+   "ld_article": 0,
+   "ld_types": [],
+   "ld_published": 0,
+   "ld_modified": 0,
+   "ld_author": 0,
+   "ld_author_types": [],
+   "ld_image": 0,
+   "ld_publisher": 0,
+   "ld_bread": 0,
+   "ld_bread_how": [],
+   "ld_faq": 0,
+   "ld_all_types": [],
+   "date_label": 0,
+   "date_labels": [],
+   "date_text": 10,
+   "time_el": 0,
+   "bread": 0,
+   "related": 0,
+   "related_heads": [],
+   "cattag": 10,
+   "toc": 10,
+   "h1_one": 10,
+   "title_has_h1": 10,
+   "title_len": {
+    "med": 57.0,
+    "min": 53,
+    "max": 68,
+    "text": "57文字（53〜68）"
+   },
+   "desc_has": 10,
+   "desc_len": {
+    "med": 116.5,
+    "min": 94,
+    "max": 136,
+    "text": "116文字（94〜136）"
+   },
+   "desc_over160": 0,
+   "canonical_self": 9,
+   "canonical_has": 10,
+   "og_image": 10,
+   "tw_card": 0,
+   "feed": 0,
+   "lang_ja": 10,
+   "words": {
+    "med": 7154.5,
+    "min": 3607,
+    "max": 8320,
+    "text": "7,154文字（3,607〜8,320）"
+   },
+   "h2": {
+    "med": 8.0,
+    "min": 7,
+    "max": 11,
+    "text": "8個（7〜11）"
+   },
+   "h3": {
+    "med": 15.5,
+    "min": 4,
+    "max": 19,
+    "text": "16個（4〜19）"
+   },
+   "imgs": {
+    "med": 14.5,
+    "min": 8,
+    "max": 19,
+    "text": "14枚（8〜19）"
+   },
+   "tables_any": 9,
+   "faq_head": 2,
+   "summary_head": 1,
+   "links_internal": {
+    "med": 13.0,
+    "min": 7,
+    "max": 19,
+    "text": "13本（7〜19）"
+   },
+   "links_external": {
+    "med": 4.5,
+    "min": 0,
+    "max": 13,
+    "text": "4本（0〜13）"
+   },
+   "cta_any": 10,
+   "img_total": 136,
+   "img_alt_empty": 80,
+   "img_wh": 0,
+   "img_srcset": 0,
+   "img_lazy": 0,
+   "hero_n": 10,
+   "hero_fileW": {
+    "med": 1301.5,
+    "min": 800,
+    "max": 1366,
+    "text": "1,302px（800〜1,366）"
+   },
+   "hero_ratio": {
+    "med": 1.9425373134328359,
+    "min": 1.1940298507462686,
+    "max": 2.038805970149254,
+    "text": "1.9倍（1.2〜2.0）"
+   },
+   "hero_kb": {
+    "med": 490171.0,
+    "min": 128810,
+    "max": 1132503,
+    "text": "490KB（129〜1,133）"
+   },
+   "hero_fmt": [
+    "jpeg"
+   ],
+   "hero_wh": 0,
+   "hero_srcset": 0,
+   "hero_lazy": 0,
+   "hero_prio": 0,
+   "kb_early": {
+    "med": 6403656.0,
+    "min": 3678402,
+    "max": 7953097,
+    "text": "6,404KB（3,678〜7,953）"
+   },
+   "kb_all": {
+    "med": 6407537.0,
+    "min": 3678442,
+    "max": 7953137,
+    "text": "6,408KB（3,678〜7,953）"
+   },
+   "req_early": {
+    "med": 157.0,
+    "min": 143,
+    "max": 163,
+    "text": "157個（143〜163）"
+   },
+   "img_kb": {
+    "med": 4053684.0,
+    "min": 1544153,
+    "max": 5509774,
+    "text": "4,054KB（1,544〜5,510）"
+   },
+   "js_kb": {
+    "med": 1290104.0,
+    "min": 1285109,
+    "max": 1292641,
+    "text": "1,290KB（1,285〜1,293）"
+   },
+   "third": {
+    "med": 119.5,
+    "min": 109,
+    "max": 124,
+    "text": "120個（109〜124）"
+   },
+   "dom": {
+    "med": 679.0,
+    "min": 527,
+    "max": 864,
+    "text": "679個（527〜864）"
+   },
+   "proto": [
+    "h3"
+   ],
+   "enc": [
+    "br"
+   ],
+   "root_how": [
+    "h1 を含む article／main"
+   ],
+   "status": [
+    200
+   ],
+   "redir": 0,
+   "font": [
+    "16px"
+   ],
+   "hero_over200": 9,
+   "xhr_kb": {
+    "med": 8068.5,
+    "min": 7988,
+    "max": 14891,
+    "text": "8KB（8〜15）"
+   },
+   "font_kb": {
+    "med": 968534.5,
+    "min": 751631,
+    "max": 1134700,
+    "text": "969KB（752〜1,135）"
+   },
+   "css_kb": {
+    "med": 83403.0,
+    "min": 83324,
+    "max": 84014,
+    "text": "83KB（83〜84）"
+   },
+   "tables_n": {
+    "med": 6.0,
+    "min": 0,
+    "max": 9,
+    "text": "6個（0〜9）"
+   }
+  },
+  "さくらのナレッジ": {
+   "n": 10,
+   "ld_article": 10,
+   "ld_types": [
+    "Article"
+   ],
+   "ld_published": 10,
+   "ld_modified": 10,
+   "ld_author": 10,
+   "ld_author_types": [
+    "Person"
+   ],
+   "ld_image": 10,
+   "ld_publisher": 10,
+   "ld_bread": 10,
+   "ld_bread_how": [
+    "JSON-LD"
+   ],
+   "ld_faq": 0,
+   "ld_all_types": [
+    "Article",
+    "BreadcrumbList"
+   ],
+   "date_label": 10,
+   "date_labels": [
+    "作成日",
+    "公開日",
+    "更新日"
+   ],
+   "date_text": 10,
+   "time_el": 10,
+   "bread": 10,
+   "related": 10,
+   "related_heads": [
+    "関連記事"
+   ],
+   "cattag": 10,
+   "toc": 10,
+   "h1_one": 9,
+   "title_has_h1": 10,
+   "title_len": {
+    "med": 50.5,
+    "min": 35,
+    "max": 78,
+    "text": "50文字（35〜78）"
+   },
+   "desc_has": 10,
+   "desc_len": {
+    "med": 114.0,
+    "min": 110,
+    "max": 114,
+    "text": "114文字（110〜114）"
+   },
+   "desc_over160": 0,
+   "canonical_self": 10,
+   "canonical_has": 10,
+   "og_image": 10,
+   "tw_card": 10,
+   "feed": 10,
+   "lang_ja": 10,
+   "words": {
+    "med": 5030.0,
+    "min": 3107,
+    "max": 40774,
+    "text": "5,030文字（3,107〜40,774）"
+   },
+   "h2": {
+    "med": 6.0,
+    "min": 4,
+    "max": 8,
+    "text": "6個（4〜8）"
+   },
+   "h3": {
+    "med": 0.5,
+    "min": 0,
+    "max": 21,
+    "text": "0個（0〜21）"
+   },
+   "imgs": {
+    "med": 10.0,
+    "min": 1,
+    "max": 21,
+    "text": "10枚（1〜21）"
+   },
+   "tables_any": 4,
+   "faq_head": 0,
+   "summary_head": 3,
+   "links_internal": {
+    "med": 12.0,
+    "min": 3,
+    "max": 25,
+    "text": "12本（3〜25）"
+   },
+   "links_external": {
+    "med": 6.0,
+    "min": 1,
+    "max": 38,
+    "text": "6本（1〜38）"
+   },
+   "cta_any": 2,
+   "img_total": 110,
+   "img_alt_empty": 100,
+   "img_wh": 110,
+   "img_srcset": 108,
+   "img_lazy": 0,
+   "hero_n": 10,
+   "hero_fileW": {
+    "med": 768.0,
+    "min": 767,
+    "max": 768,
+    "text": "768px（767〜768）"
+   },
+   "hero_ratio": {
+    "med": 1.1130434782608696,
+    "min": 1.1115942028985508,
+    "max": 1.1130434782608696,
+    "text": "1.1倍（1.1〜1.1）"
+   },
+   "hero_kb": {
+    "med": 209727.5,
+    "min": 32817,
+    "max": 584535,
+    "text": "210KB（33〜585）"
+   },
+   "hero_fmt": [
+    "jpeg",
+    "png"
+   ],
+   "hero_wh": 10,
+   "hero_srcset": 10,
+   "hero_lazy": 0,
+   "hero_prio": 10,
+   "kb_early": {
+    "med": 1858135.5,
+    "min": 1686779,
+    "max": 2515500,
+    "text": "1,858KB（1,687〜2,516）"
+   },
+   "kb_all": {
+    "med": 3465824.0,
+    "min": 1740244,
+    "max": 6341785,
+    "text": "3,466KB（1,740〜6,342）"
+   },
+   "req_early": {
+    "med": 49.0,
+    "min": 48,
+    "max": 56,
+    "text": "49個（48〜56）"
+   },
+   "img_kb": {
+    "med": 211075.0,
+    "min": 33874,
+    "max": 862626,
+    "text": "211KB（34〜863）"
+   },
+   "js_kb": {
+    "med": 1512472.0,
+    "min": 1512365,
+    "max": 1530843,
+    "text": "1,512KB（1,512〜1,531）"
+   },
+   "third": {
+    "med": 39.0,
+    "min": 39,
+    "max": 47,
+    "text": "39個（39〜47）"
+   },
+   "dom": {
+    "med": 420.0,
+    "min": 328,
+    "max": 1015,
+    "text": "420個（328〜1,015）"
+   },
+   "proto": [
+    "h2"
+   ],
+   "enc": [
+    "gzip"
+   ],
+   "root_how": [
+    "h1 を含む article／main"
+   ],
+   "status": [
+    200
+   ],
+   "redir": 0,
+   "font": [
+    "18px"
+   ],
+   "hero_over200": 5,
+   "xhr_kb": {
+    "med": 2788.0,
+    "min": 2388,
+    "max": 3087,
+    "text": "3KB（2〜3）"
+   },
+   "font_kb": {
+    "med": 76308.0,
+    "min": 67075,
+    "max": 110556,
+    "text": "76KB（67〜111）"
+   },
+   "css_kb": {
+    "med": 30147.0,
+    "min": 30129,
+    "max": 30165,
+    "text": "30KB（30〜30）"
+   },
+   "tables_n": {
+    "med": 0.0,
+    "min": 0,
+    "max": 5,
+    "text": "0個（0〜5）"
+   }
+  },
+  "SmartHR Mag.": {
+   "n": 10,
+   "ld_article": 10,
+   "ld_types": [
+    "Article"
+   ],
+   "ld_published": 10,
+   "ld_modified": 1,
+   "ld_author": 10,
+   "ld_author_types": [
+    "Person"
+   ],
+   "ld_image": 10,
+   "ld_publisher": 10,
+   "ld_bread": 10,
+   "ld_bread_how": [
+    "JSON-LD"
+   ],
+   "ld_faq": 1,
+   "ld_all_types": [
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+   ],
+   "date_label": 10,
+   "date_labels": [
+    "公開日",
+    "更新日"
+   ],
+   "date_text": 10,
+   "time_el": 10,
+   "bread": 10,
+   "related": 10,
+   "related_heads": [
+    "おすすめ記事"
+   ],
+   "cattag": 10,
+   "toc": 0,
+   "h1_one": 10,
+   "title_has_h1": 9,
+   "title_len": {
+    "med": 49.5,
+    "min": 43,
+    "max": 62,
+    "text": "50文字（43〜62）"
+   },
+   "desc_has": 10,
+   "desc_len": {
+    "med": 99.5,
+    "min": 25,
+    "max": 158,
+    "text": "100文字（25〜158）"
+   },
+   "desc_over160": 0,
+   "canonical_self": 10,
+   "canonical_has": 10,
+   "og_image": 10,
+   "tw_card": 10,
+   "feed": 0,
+   "lang_ja": 10,
+   "words": {
+    "med": 8714.0,
+    "min": 5311,
+    "max": 14097,
+    "text": "8,714文字（5,311〜14,097）"
+   },
+   "h2": {
+    "med": 7.0,
+    "min": 5,
+    "max": 22,
+    "text": "7個（5〜22）"
+   },
+   "h3": {
+    "med": 8.0,
+    "min": 1,
+    "max": 18,
+    "text": "8個（1〜18）"
+   },
+   "imgs": {
+    "med": 12.0,
+    "min": 4,
+    "max": 33,
+    "text": "12枚（4〜33）"
+   },
+   "tables_any": 3,
+   "faq_head": 1,
+   "summary_head": 0,
+   "links_internal": {
+    "med": 24.0,
+    "min": 9,
+    "max": 68,
+    "text": "24本（9〜68）"
+   },
+   "links_external": {
+    "med": 9.5,
+    "min": 3,
+    "max": 35,
+    "text": "10本（3〜35）"
+   },
+   "cta_any": 5,
+   "img_total": 145,
+   "img_alt_empty": 116,
+   "img_wh": 138,
+   "img_srcset": 138,
+   "img_lazy": 128,
+   "hero_n": 10,
+   "hero_fileW": {
+    "med": 2360.0,
+    "min": 2360,
+    "max": 2360,
+    "text": "2,360px（2,360〜2,360）"
+   },
+   "hero_ratio": {
+    "med": 3.1466666666666665,
+    "min": 3.1466666666666665,
+    "max": 3.1466666666666665,
+    "text": "3.1倍（3.1〜3.1）"
+   },
+   "hero_kb": {
+    "med": 78625.0,
+    "min": 31104,
+    "max": 195715,
+    "text": "79KB（31〜196）"
+   },
+   "hero_fmt": [
+    "webp"
+   ],
+   "hero_wh": 10,
+   "hero_srcset": 10,
+   "hero_lazy": 0,
+   "hero_prio": 0,
+   "kb_early": {
+    "med": 2413187.5,
+    "min": 2145397,
+    "max": 3223771,
+    "text": "2,413KB（2,145〜3,224）"
+   },
+   "kb_all": {
+    "med": 4674373.0,
+    "min": 3914139,
+    "max": 5886914,
+    "text": "4,674KB（3,914〜5,887）"
+   },
+   "req_early": {
+    "med": 112.0,
+    "min": 105,
+    "max": 116,
+    "text": "112個（105〜116）"
+   },
+   "img_kb": {
+    "med": 463902.5,
+    "min": 224288,
+    "max": 1280947,
+    "text": "464KB（224〜1,281）"
+   },
+   "js_kb": {
+    "med": 1677889.5,
+    "min": 1677451,
+    "max": 1697896,
+    "text": "1,678KB（1,677〜1,698）"
+   },
+   "third": {
+    "med": 68.0,
+    "min": 61,
+    "max": 74,
+    "text": "68個（61〜74）"
+   },
+   "dom": {
+    "med": 1816.5,
+    "min": 1661,
+    "max": 2454,
+    "text": "1,816個（1,661〜2,454）"
+   },
+   "proto": [
+    "h2"
+   ],
+   "enc": [
+    "br"
+   ],
+   "root_how": [
+    "h1 を含む article／main"
+   ],
+   "status": [
+    200
+   ],
+   "redir": 0,
+   "font": [
+    "16px"
+   ],
+   "hero_over200": 0,
+   "xhr_kb": {
+    "med": 106490.5,
+    "min": 100389,
+    "max": 138096,
+    "text": "106KB（100〜138）"
+   },
+   "font_kb": {
+    "med": 42194.5,
+    "min": 42177,
+    "max": 42227,
+    "text": "42KB（42〜42）"
+   },
+   "css_kb": {
+    "med": 37504.5,
+    "min": 37461,
+    "max": 37969,
+    "text": "38KB（37〜38）"
+   },
+   "tables_n": {
+    "med": 0.0,
+    "min": 0,
+    "max": 16,
+    "text": "0個（0〜16）"
+   }
+  },
+  "LISKUL": {
+   "n": 10,
+   "ld_article": 10,
+   "ld_types": [
+    "BlogPosting"
+   ],
+   "ld_published": 10,
+   "ld_modified": 10,
+   "ld_author": 10,
+   "ld_author_types": [
+    "Person"
+   ],
+   "ld_image": 10,
+   "ld_publisher": 10,
+   "ld_bread": 10,
+   "ld_bread_how": [
+    "microdata"
+   ],
+   "ld_faq": 0,
+   "ld_all_types": [
+    "BlogPosting"
+   ],
+   "date_label": 10,
+   "date_labels": [
+    "公開日",
+    "公開：",
+    "更新：",
+    "最終更新日"
+   ],
+   "date_text": 10,
+   "time_el": 0,
+   "bread": 10,
+   "related": 10,
+   "related_heads": [
+    "あわせて読みたい記事"
+   ],
+   "cattag": 10,
+   "toc": 10,
+   "h1_one": 10,
+   "title_has_h1": 10,
+   "title_len": {
+    "med": 45.5,
+    "min": 41,
+    "max": 53,
+    "text": "46文字（41〜53）"
+   },
+   "desc_has": 10,
+   "desc_len": {
+    "med": 120.0,
+    "min": 112,
+    "max": 148,
+    "text": "120文字（112〜148）"
+   },
+   "desc_over160": 0,
+   "canonical_self": 10,
+   "canonical_has": 10,
+   "og_image": 10,
+   "tw_card": 10,
+   "feed": 10,
+   "lang_ja": 10,
+   "words": {
+    "med": 10469.0,
+    "min": 9053,
+    "max": 16457,
+    "text": "10,469文字（9,053〜16,457）"
+   },
+   "h2": {
+    "med": 14.0,
+    "min": 7,
+    "max": 21,
+    "text": "14個（7〜21）"
+   },
+   "h3": {
+    "med": 14.0,
+    "min": 3,
+    "max": 44,
+    "text": "14個（3〜44）"
+   },
+   "imgs": {
+    "med": 8.0,
+    "min": 1,
+    "max": 18,
+    "text": "8枚（1〜18）"
+   },
+   "tables_any": 10,
+   "faq_head": 1,
+   "summary_head": 10,
+   "links_internal": {
+    "med": 3.0,
+    "min": 0,
+    "max": 7,
+    "text": "3本（0〜7）"
+   },
+   "links_external": {
+    "med": 27.5,
+    "min": 4,
+    "max": 63,
+    "text": "28本（4〜63）"
+   },
+   "cta_any": 9,
+   "img_total": 89,
+   "img_alt_empty": 1,
+   "img_wh": 19,
+   "img_srcset": 0,
+   "img_lazy": 1,
+   "hero_n": 10,
+   "hero_fileW": {
+    "med": 490.0,
+    "min": 490,
+    "max": 490,
+    "text": "490px（490〜490）"
+   },
+   "hero_ratio": {
+    "med": 0.6533333333333333,
+    "min": 0.6533333333333333,
+    "max": 0.6533333333333333,
+    "text": "0.7倍（0.7〜0.7）"
+   },
+   "hero_kb": {
+    "med": 24018.5,
+    "min": 10722,
+    "max": 35137,
+    "text": "24KB（11〜35）"
+   },
+   "hero_fmt": [
+    "webp"
+   ],
+   "hero_wh": 10,
+   "hero_srcset": 0,
+   "hero_lazy": 0,
+   "hero_prio": 10,
+   "kb_early": {
+    "med": 1917895.0,
+    "min": 1490631,
+    "max": 2478991,
+    "text": "1,918KB（1,491〜2,479）"
+   },
+   "kb_all": {
+    "med": 1984145.0,
+    "min": 1520307,
+    "max": 2524532,
+    "text": "1,984KB（1,520〜2,525）"
+   },
+   "req_early": {
+    "med": 79.0,
+    "min": 67,
+    "max": 87,
+    "text": "79個（67〜87）"
+   },
+   "img_kb": {
+    "med": 536883.5,
+    "min": 111768,
+    "max": 1100051,
+    "text": "537KB（112〜1,100）"
+   },
+   "js_kb": {
+    "med": 1219661.0,
+    "min": 1218034,
+    "max": 1223610,
+    "text": "1,220KB（1,218〜1,224）"
+   },
+   "third": {
+    "med": 36.0,
+    "min": 36,
+    "max": 47,
+    "text": "36個（36〜47）"
+   },
+   "dom": {
+    "med": 1174.0,
+    "min": 822,
+    "max": 1645,
+    "text": "1,174個（822〜1,645）"
+   },
+   "proto": [
+    "h2"
+   ],
+   "enc": [
+    "gzip"
+   ],
+   "root_how": [
+    "h1 を含む article／main"
+   ],
+   "status": [
+    200
+   ],
+   "redir": 0,
+   "font": [
+    "17px"
+   ],
+   "hero_over200": 0,
+   "xhr_kb": {
+    "med": 1915.5,
+    "min": 1848,
+    "max": 5254,
+    "text": "2KB（2〜5）"
+   },
+   "font_kb": {
+    "med": 72125.0,
+    "min": 72125,
+    "max": 72126,
+    "text": "72KB（72〜72）"
+   },
+   "css_kb": {
+    "med": 2068.0,
+    "min": 2068,
+    "max": 2068,
+    "text": "2KB（2〜2）"
+   },
+   "tables_n": {
+    "med": 8.5,
+    "min": 1,
+    "max": 16,
+    "text": "8個（1〜16）"
+   }
+  }
+ },
+ "speed": {
+  "iot.softbank.jp": {
+   "pages": [
+    {
+     "url": "https://iot.softbank.jp/blog/rtk-positioning-explained/",
+     "runs": 3,
+     "lcp": 19088,
+     "lcp_all": [
+      19288,
+      19088,
+      19032
+     ],
+     "fcp": 5148,
+     "ttfb": 200,
+     "cls": 0.046,
+     "kb": 3998.686,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 472836,
+     "loaded": true
+    },
+    {
+     "url": "https://iot.softbank.jp/blog/lte-cat1-bis-iot/",
+     "runs": 3,
+     "lcp": 19032,
+     "lcp_all": [
+      19032,
+      19072,
+      18944
+     ],
+     "fcp": 5304,
+     "ttfb": 204,
+     "cls": 0.046,
+     "kb": 4045.808,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 481888,
+     "loaded": true
+    },
+    {
+     "url": "https://iot.softbank.jp/blog/mobile-signal-problems-causes-solutions/",
+     "runs": 3,
+     "lcp": 4840,
+     "lcp_all": [
+      4924,
+      4760,
+      4840
+     ],
+     "fcp": 4840,
+     "ttfb": 284,
+     "cls": 0.046,
+     "kb": 3486.573,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 109850,
+     "loaded": true
+    }
+   ],
+   "lcp": 19032,
+   "fcp": 5148,
+   "ttfb": 204,
+   "cls": 0.046,
+   "kb": 3998.686,
+   "lcp_min": 4840,
+   "lcp_max": 19088
+  },
+  "SORACOM": {
+   "pages": [
+    {
+     "url": "https://blog.soracom.com/ja-jp/2026/12/22/soracom-biweekly-94/",
+     "runs": 3,
+     "lcp": 3352,
+     "lcp_all": [
+      3480,
+      3288,
+      3352
+     ],
+     "fcp": 3352,
+     "ttfb": 155,
+     "cls": 0.086,
+     "kb": 2312.146,
+     "lcp_tag": [
+      "H1"
+     ],
+     "lcp_kb": null,
+     "loaded": true
+    },
+    {
+     "url": "https://blog.soracom.com/ja-jp/2026/12/21/sre-interview-2026/",
+     "runs": 3,
+     "lcp": 2644,
+     "lcp_all": [
+      2804,
+      2644,
+      2616
+     ],
+     "fcp": 2644,
+     "ttfb": 173,
+     "cls": 0.146,
+     "kb": 1776.558,
+     "lcp_tag": [
+      "H1"
+     ],
+     "lcp_kb": null,
+     "loaded": true
+    },
+    {
+     "url": "https://blog.soracom.com/ja-jp/2026/12/21/aws-reinvent-2026-iot-ai-context/",
+     "runs": 3,
+     "lcp": 3220,
+     "lcp_all": [
+      3332,
+      3220,
+      3172
+     ],
+     "fcp": 3220,
+     "ttfb": 175,
+     "cls": 0.202,
+     "kb": 2312.766,
+     "lcp_tag": [
+      "H1"
+     ],
+     "lcp_kb": null,
+     "loaded": true
+    }
+   ],
+   "lcp": 3220,
+   "fcp": 3220,
+   "ttfb": 173,
+   "cls": 0.146,
+   "kb": 2312.146,
+   "lcp_min": 2644,
+   "lcp_max": 3352
+  },
+  "KDDI": {
+   "pages": [
+    {
+     "url": "https://biz.kddi.com/content/column/facility/telecom-bcp/",
+     "runs": 3,
+     "lcp": 15616,
+     "lcp_all": [
+      16688,
+      15616,
+      15440
+     ],
+     "fcp": 5040,
+     "ttfb": 173,
+     "cls": 0.059,
+     "kb": 4483.654,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 105423,
+     "loaded": true
+    },
+    {
+     "url": "https://biz.kddi.com/content/column/smartwork/what-is-drone/",
+     "runs": 3,
+     "lcp": 5132,
+     "lcp_all": [
+      5276,
+      5132,
+      5108
+     ],
+     "fcp": 5000,
+     "ttfb": 154,
+     "cls": 0.037,
+     "kb": 4124.96,
+     "lcp_tag": [
+      "DIV"
+     ],
+     "lcp_kb": null,
+     "loaded": true
+    },
+    {
+     "url": "https://biz.kddi.com/content/column/smartwork/what-is-cyber-attack/",
+     "runs": 3,
+     "lcp": 5208,
+     "lcp_all": [
+      10228,
+      5208,
+      5160
+     ],
+     "fcp": 5060,
+     "ttfb": 154,
+     "cls": 0.037,
+     "kb": 4828.646,
+     "lcp_tag": [
+      "DIV"
+     ],
+     "lcp_kb": null,
+     "loaded": true
+    }
+   ],
+   "lcp": 5208,
+   "fcp": 5040,
+   "ttfb": 154,
+   "cls": 0.037,
+   "kb": 4483.654,
+   "lcp_min": 5132,
+   "lcp_max": 15616
+  },
+  "ドコモビジネス": {
+   "pages": [
+    {
+     "url": "https://www.ntt.com/bizon/nencho-paperless.html",
+     "runs": 3,
+     "lcp": 12468,
+     "lcp_all": [
+      12372,
+      12468,
+      12488
+     ],
+     "fcp": 3528,
+     "ttfb": 170,
+     "cls": 0.001,
+     "kb": 8012.205,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 33845,
+     "loaded": false
+    },
+    {
+     "url": "https://www.ntt.com/bizon/ai-cyberattack.html",
+     "runs": 3,
+     "lcp": 28120,
+     "lcp_all": [
+      27768,
+      28128,
+      28120
+     ],
+     "fcp": 3704,
+     "ttfb": 230,
+     "cls": 0.105,
+     "kb": 5963.911,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 317960,
+     "loaded": false
+    },
+    {
+     "url": "https://www.ntt.com/bizon/chat-gpt.html",
+     "runs": 3,
+     "lcp": 3728,
+     "lcp_all": [
+      3700,
+      3728,
+      3728
+     ],
+     "fcp": 3520,
+     "ttfb": 155,
+     "cls": 0.001,
+     "kb": 5800.394,
+     "lcp_tag": [
+      "SPAN"
+     ],
+     "lcp_kb": null,
+     "loaded": false
+    }
+   ],
+   "lcp": 12468,
+   "fcp": 3528,
+   "ttfb": 170,
+   "cls": 0.001,
+   "kb": 5963.911,
+   "lcp_min": 3728,
+   "lcp_max": 28120
+  },
+  "ドコモビジネス IoTコラム": {
+   "pages": [
+    {
+     "url": "https://www.ntt.com/business/lp/iot/column/iot.html",
+     "runs": 3,
+     "lcp": 3940,
+     "lcp_all": [
+      3680,
+      3992,
+      3940
+     ],
+     "fcp": 3924,
+     "ttfb": 153,
+     "cls": 0.015,
+     "kb": 8401.094,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 116383,
+     "loaded": false
+    },
+    {
+     "url": "https://www.ntt.com/business/lp/iot/column/jc-star.html",
+     "runs": 3,
+     "lcp": 9240,
+     "lcp_all": [
+      8036,
+      9356,
+      9240
+     ],
+     "fcp": 1992,
+     "ttfb": 154,
+     "cls": 0.091,
+     "kb": 8288.795,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 183386,
+     "loaded": false
+    },
+    {
+     "url": "https://www.ntt.com/business/lp/iot/column/iot-sim.html",
+     "runs": 3,
+     "lcp": 15408,
+     "lcp_all": [
+      14948,
+      15408,
+      15576
+     ],
+     "fcp": 1692,
+     "ttfb": 151,
+     "cls": 0.077,
+     "kb": 8372.793,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 287112,
+     "loaded": false
+    }
+   ],
+   "lcp": 9240,
+   "fcp": 1992,
+   "ttfb": 153,
+   "cls": 0.077,
+   "kb": 8372.793,
+   "lcp_min": 3940,
+   "lcp_max": 15408
+  },
+  "MEEQ コラム": {
+   "pages": [
+    {
+     "url": "https://www.meeq.com/meeq/column/005.html",
+     "runs": 3,
+     "lcp": 39568,
+     "lcp_all": [
+      40040,
+      39556,
+      39568
+     ],
+     "fcp": 1656,
+     "ttfb": 151,
+     "cls": 0.002,
+     "kb": 7345.693,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 686670,
+     "loaded": true
+    },
+    {
+     "url": "https://www.meeq.com/meeq/column/006.html",
+     "runs": 3,
+     "lcp": 24772,
+     "lcp_all": [
+      24872,
+      24772,
+      24748
+     ],
+     "fcp": 1652,
+     "ttfb": 177,
+     "cls": 0.002,
+     "kb": 5111.051,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 442028,
+     "loaded": true
+    },
+    {
+     "url": "https://www.meeq.com/meeq/column/004.html",
+     "runs": 3,
+     "lcp": 25148,
+     "lcp_all": [
+      25148,
+      25140,
+      25400
+     ],
+     "fcp": 1808,
+     "ttfb": 230,
+     "cls": 0.002,
+     "kb": 6511.27,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 394632,
+     "loaded": true
+    }
+   ],
+   "lcp": 25148,
+   "fcp": 1656,
+   "ttfb": 177,
+   "cls": 0.002,
+   "kb": 6511.27,
+   "lcp_min": 24772,
+   "lcp_max": 39568
+  },
+  "さくらのナレッジ": {
+   "pages": [
+    {
+     "url": "https://knowledge.sakura.ad.jp/36816/",
+     "runs": 3,
+     "lcp": 1264,
+     "lcp_all": [
+      1440,
+      1212,
+      1264
+     ],
+     "fcp": 1264,
+     "ttfb": 292,
+     "cls": 0.011,
+     "kb": 1707.814,
+     "lcp_tag": [
+      "P"
+     ],
+     "lcp_kb": null,
+     "loaded": true
+    },
+    {
+     "url": "https://knowledge.sakura.ad.jp/52126/",
+     "runs": 3,
+     "lcp": 13396,
+     "lcp_all": [
+      13776,
+      13396,
+      13384
+     ],
+     "fcp": 1020,
+     "ttfb": 165,
+     "cls": 0,
+     "kb": 2515.725,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 584751,
+     "loaded": true
+    },
+    {
+     "url": "https://knowledge.sakura.ad.jp/52260/",
+     "runs": 3,
+     "lcp": 10352,
+     "lcp_all": [
+      10660,
+      10352,
+      9848
+     ],
+     "fcp": 1084,
+     "ttfb": 212,
+     "cls": 0,
+     "kb": 1803.6,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 155769,
+     "loaded": true
+    }
+   ],
+   "lcp": 10352,
+   "fcp": 1084,
+   "ttfb": 212,
+   "cls": 0,
+   "kb": 1803.6,
+   "lcp_min": 1264,
+   "lcp_max": 13396
+  },
+  "SmartHR Mag.": {
+   "pages": [
+    {
+     "url": "https://mag.smarthr.jp/hr/procedure/shakaihokenryo/",
+     "runs": 3,
+     "lcp": 2728,
+     "lcp_all": [
+      2856,
+      2724,
+      2728
+     ],
+     "fcp": 1796,
+     "ttfb": 157,
+     "cls": 0,
+     "kb": 3222.069,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 45807,
+     "loaded": true
+    },
+    {
+     "url": "https://mag.smarthr.jp/work/environment/smarthr-shougaisha-koyou-torikumi-2/",
+     "runs": 3,
+     "lcp": 2524,
+     "lcp_all": [
+      2524,
+      2500,
+      2552
+     ],
+     "fcp": 1768,
+     "ttfb": 155,
+     "cls": 0,
+     "kb": 2147.565,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 55481,
+     "loaded": true
+    },
+    {
+     "url": "https://mag.smarthr.jp/work/well-working/ai-roudouzikan/",
+     "runs": 3,
+     "lcp": 7032,
+     "lcp_all": [
+      6988,
+      7032,
+      7064
+     ],
+     "fcp": 1780,
+     "ttfb": 170,
+     "cls": 0,
+     "kb": 2278.906,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 195705,
+     "loaded": true
+    }
+   ],
+   "lcp": 2728,
+   "fcp": 1780,
+   "ttfb": 157,
+   "cls": 0,
+   "kb": 2278.906,
+   "lcp_min": 2524,
+   "lcp_max": 7032
+  },
+  "LISKUL": {
+   "pages": [
+    {
+     "url": "https://liskul.com/employee-benefits-resort-186284",
+     "runs": 3,
+     "lcp": 3104,
+     "lcp_all": [
+      3296,
+      3068,
+      3104
+     ],
+     "fcp": 2120,
+     "ttfb": 156,
+     "cls": 0.01,
+     "kb": 1497.568,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 14999,
+     "loaded": true
+    },
+    {
+     "url": "https://liskul.com/employee-benefits-accommodation-186267",
+     "runs": 3,
+     "lcp": 3136,
+     "lcp_all": [
+      3320,
+      3136,
+      3120
+     ],
+     "fcp": 2116,
+     "ttfb": 165,
+     "cls": 0.01,
+     "kb": 1496.899,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 16097,
+     "loaded": true
+    },
+    {
+     "url": "https://liskul.com/kaonavi-180591",
+     "runs": 3,
+     "lcp": 3000,
+     "lcp_all": [
+      3100,
+      3000,
+      2916
+     ],
+     "fcp": 2116,
+     "ttfb": 164,
+     "cls": 0.01,
+     "kb": 1571.489,
+     "lcp_tag": [
+      "IMG"
+     ],
+     "lcp_kb": 10722,
+     "loaded": true
+    }
+   ],
+   "lcp": 3104,
+   "fcp": 2116,
+   "ttfb": 164,
+   "cls": 0.01,
+   "kb": 1497.568,
+   "lcp_min": 3000,
+   "lcp_max": 3136
+  }
+ },
+ "topic": [
+  {
+   "label": "LTE Cat.1 bis｜iot.softbank.jp",
+   "url": "https://iot.softbank.jp/blog/lte-cat1-bis-iot/",
+   "final": "https://iot.softbank.jp/blog/lte-cat1-bis-iot/",
+   "status": 200,
+   "title": "LTE Cat.1 bisとは？Cat.1・LTE-Mとの違いや特徴・用途を解説 ｜ソフトバンクのIoT Magazine｜ソフトバンクのIoT",
+   "h1": [
+    "LTE Cat.1 bisとは？Cat.1・LTE-M・NB-IoTとの違いやIoT機器への採用ポイントを解説"
+   ],
+   "words": 4220,
+   "h2": 5,
+   "h3": 8,
+   "imgs": 4,
+   "tables": 1,
+   "ld": [],
+   "pub": null,
+   "mod": null,
+   "author": [],
+   "dateLabels": [],
+   "dateTexts": [
+    "2026年11月25日"
+   ],
+   "bread": true,
+   "ldBread": false,
+   "related": [],
+   "toc": 5,
+   "desc_len": 130,
+   "title_len": 72,
+   "internal": 3,
+   "external": 7,
+   "heroW": 2560,
+   "heroKB": 482,
+   "kb": 4049,
+   "faq": 0,
+   "rootHow": "サイトごとの指定",
+   "rootTag": "DIV.c-blogSingle-main"
+  },
+  {
+   "label": "LTE Cat.1 bis｜IIJ エンジニアブログ",
+   "url": "https://eng-blog.iij.ad.jp/archives/25097",
+   "final": "https://eng-blog.iij.ad.jp/archives/25097",
+   "status": 200,
+   "title": "LTE Cat.1 bis ってなに？ (いまさらLTE？) | IIJ Engineers Blog",
+   "h1": [
+    "LTE Cat.1 bis ってなに？ (いまさらLTE？)"
+   ],
+   "words": 4199,
+   "h2": 5,
+   "h3": 0,
+   "imgs": 2,
+   "tables": 1,
+   "ld": [],
+   "pub": null,
+   "mod": null,
+   "author": [],
+   "dateLabels": [
+    "公開日"
+   ],
+   "dateTexts": [
+    "2024年04月22日",
+    "2024年4月22日",
+    "2018年11月 15日"
+   ],
+   "bread": false,
+   "ldBread": false,
+   "related": [
+    "関連記事"
+   ],
+   "toc": 0,
+   "desc_len": 83,
+   "title_len": 51,
+   "internal": 9,
+   "external": 0,
+   "heroW": 885,
+   "heroKB": 78,
+   "kb": 9313,
+   "faq": 0,
+   "rootHow": "h1 を含む article／main",
+   "rootTag": "ARTICLE.article-single"
+  },
+  {
+   "label": "LTE Cat.1 bis｜Quectel（日本語）",
+   "url": "https://www.quectel.com/ja/2023/07/27/what-is-lte-cat-1-bis",
+   "final": "https://www.quectel.com/ja/2023/07/27/what-is-lte-cat-1-bis",
+   "status": 404,
+   "title": "Page not found - Quectel - Japan",
+   "h1": [],
+   "words": 111,
+   "h2": 1,
+   "h3": 0,
+   "imgs": 0,
+   "tables": 0,
+   "ld": [
+    "WebSite"
+   ],
+   "pub": null,
+   "mod": null,
+   "author": [],
+   "dateLabels": [],
+   "dateTexts": [],
+   "bread": false,
+   "ldBread": false,
+   "related": [],
+   "toc": 0,
+   "desc_len": 0,
+   "title_len": 32,
+   "internal": 1,
+   "external": 0,
+   "heroW": null,
+   "heroKB": null,
+   "kb": 1208,
+   "faq": 0,
+   "rootHow": "h1 を含む article／main",
+   "rootTag": "MAIN.relative"
+  },
+  {
+   "label": "RTK｜iot.softbank.jp",
+   "url": "https://iot.softbank.jp/blog/rtk-positioning-explained/",
+   "final": "https://iot.softbank.jp/blog/rtk-positioning-explained/",
+   "status": 200,
+   "title": "RTKとは？高精度測位の仕組みと用途を解説 ｜ソフトバンクのIoT Magazine｜ソフトバンクのIoT",
+   "h1": [
+    "RTK方式とは？高精度測位の仕組みと代表的な用途"
+   ],
+   "words": 2843,
+   "h2": 3,
+   "h3": 1,
+   "imgs": 3,
+   "tables": 0,
+   "ld": [],
+   "pub": null,
+   "mod": null,
+   "author": [],
+   "dateLabels": [],
+   "dateTexts": [
+    "2026年12月1日",
+    "2026年12月22日",
+    "2026年12月15日"
+   ],
+   "bread": true,
+   "ldBread": false,
+   "related": [],
+   "toc": 3,
+   "desc_len": 98,
+   "title_len": 53,
+   "internal": 1,
+   "external": 0,
+   "heroW": 2560,
+   "heroKB": 473,
+   "kb": 3998,
+   "faq": 0,
+   "rootHow": "サイトごとの指定",
+   "rootTag": "DIV.c-blogSingle-main"
+  },
+  {
+   "label": "RTK｜ソフトバンク ビジネスブログ",
+   "url": "https://www.softbank.jp/business/content/blog/202009/rtk-gps",
+   "final": "https://www.softbank.jp/business/content/blog/202009/rtk-gps",
+   "status": 200,
+   "title": "RTKとGPSの違いとは？これからの高精度測位サービスについて｜ビジネスブログ｜ソフトバンク",
+   "h1": [
+    "RTKとGPSの違いとは？これからの高精度測位サービスについて"
+   ],
+   "words": 3603,
+   "h2": 5,
+   "h3": 5,
+   "imgs": 2,
+   "tables": 0,
+   "ld": [
+    "BreadcrumbList",
+    "WebPage",
+    "Corporation",
+    "BlogPosting"
+   ],
+   "pub": "2020-09-11",
+   "mod": null,
+   "author": [
+    "Organization"
+   ],
+   "dateLabels": [],
+   "dateTexts": [
+    "2020年9月11日",
+    "2022年9月5日",
+    "2026/1/6"
+   ],
+   "bread": true,
+   "ldBread": true,
+   "related": [],
+   "toc": 0,
+   "desc_len": 125,
+   "title_len": 46,
+   "internal": 8,
+   "external": 0,
+   "heroW": 750,
+   "heroKB": 17,
+   "kb": 1717,
+   "faq": 0,
+   "rootHow": "長い段落の8割を含む入れ物",
+   "rootTag": "DIV.article-container"
+  },
+  {
+   "label": "RTK｜クボタ 営農情報",
+   "url": "https://agriculture.kubota.co.jp/agriinfo/news/post_43554.html",
+   "final": "https://agriculture.kubota.co.jp/agriinfo/useful/post_43554.html",
+   "status": 200,
+   "title": "測位システムと補正情報の基礎知識｜製品活用｜営農ナビ｜農業ソリューション製品サイト｜株式会社クボタ",
+   "h1": [
+    "For Earth, For Life Kubota",
+    "測位システムと補正情報の基礎知識 お気に入りに追加 お気に入りに追加"
+   ],
+   "words": 4073,
+   "h2": 6,
+   "h3": 8,
+   "imgs": 23,
+   "tables": 5,
+   "ld": [],
+   "pub": null,
+   "mod": null,
+   "author": [],
+   "dateLabels": [],
+   "dateTexts": [
+    "2026.02.19"
+   ],
+   "bread": true,
+   "ldBread": false,
+   "related": [],
+   "toc": 3,
+   "desc_len": 79,
+   "title_len": 49,
+   "internal": 164,
+   "external": 5,
+   "heroW": 926,
+   "heroKB": 92,
+   "kb": 18259,
+   "faq": 0,
+   "rootHow": "h1 から上にたどり、文字の6割を含む入れ物",
+   "rootTag": "DIV"
+  },
+  {
+   "label": "RTK｜Artec 3D",
+   "url": "https://www.artec3d.com/ja/learning-center/how-does-rtk-work",
+   "final": "https://www.artec3d.com/ja/learning-center/how-does-rtk-work",
+   "status": 200,
+   "title": "リアルタイムキネマティクス（RTK）はどのように機能するのか？ | プロ仕様の 3D スキャン・ソリューション | Artec3D",
+   "h1": [
+    "リアルタイムキネマティクス（RTK）はどのように機能するのか？"
+   ],
+   "words": 7738,
+   "h2": 11,
+   "h3": 8,
+   "imgs": 7,
+   "tables": 0,
+   "ld": [
+    "Article",
+    "BreadcrumbList"
+   ],
+   "pub": null,
+   "mod": null,
+   "author": [
+    "Person"
+   ],
+   "dateLabels": [],
+   "dateTexts": [
+    "2026年 7月 30日"
+   ],
+   "bread": true,
+   "ldBread": true,
+   "related": [],
+   "toc": 0,
+   "desc_len": 264,
+   "title_len": 65,
+   "internal": 11,
+   "external": 0,
+   "heroW": 1360,
+   "heroKB": 54,
+   "kb": 1833,
+   "faq": 0,
+   "rootHow": "長い段落の8割を含む入れ物",
+   "rootTag": "DIV.container"
+  },
+  {
+   "label": "AIカメラ｜iot.softbank.jp",
+   "url": "https://iot.softbank.jp/blog/ai-camera-what-is/",
+   "final": "https://iot.softbank.jp/blog/ai-camera-what-is/",
+   "status": 200,
+   "title": "AIカメラとは？防犯カメラとの違いや業務改善でできること ｜ソフトバンクのIoT Magazine｜ソフトバンクのIoT",
+   "h1": [
+    "AIカメラとは？防犯カメラとの違いや業務改善でできること"
+   ],
+   "words": 3030,
+   "h2": 5,
+   "h3": 10,
+   "imgs": 1,
+   "tables": 1,
+   "ld": [],
+   "pub": null,
+   "mod": null,
+   "author": [],
+   "dateLabels": [],
+   "dateTexts": [
+    "2026年6月1日",
+    "2026年12月22日",
+    "2026年12月15日"
+   ],
+   "bread": true,
+   "ldBread": false,
+   "related": [],
+   "toc": 15,
+   "desc_len": 242,
+   "title_len": 60,
+   "internal": 0,
+   "external": 0,
+   "heroW": 1536,
+   "heroKB": 1670,
+   "kb": 6991,
+   "faq": 0,
+   "rootHow": "サイトごとの指定",
+   "rootTag": "DIV.c-blogSingle-main"
+  },
+  {
+   "label": "AIカメラ｜ソフトバンク ビジネスブログ",
+   "url": "https://www.softbank.jp/business/content/blog/202311/what-is-ai-camera",
+   "final": "https://www.softbank.jp/business/content/blog/202311/what-is-ai-camera",
+   "status": 200,
+   "title": "AIカメラとは？ できることや活用事例を分かりやすく解説｜ビジネスブログ｜ソフトバンク",
+   "h1": [
+    "AIカメラとは？ できることや活用事例を分かりやすく解説"
+   ],
+   "words": 583,
+   "h2": 5,
+   "h3": 7,
+   "imgs": 1,
+   "tables": 1,
+   "ld": [
+    "BreadcrumbList",
+    "WebPage",
+    "Corporation",
+    "BlogPosting"
+   ],
+   "pub": "2023-11-30",
+   "mod": null,
+   "author": [
+    "Organization"
+   ],
+   "dateLabels": [],
+   "dateTexts": [
+    "2023年11月30日",
+    "2026/1/6",
+    "2024/12/16"
+   ],
+   "bread": true,
+   "ldBread": true,
+   "related": [],
+   "toc": 0,
+   "desc_len": 138,
+   "title_len": 43,
+   "internal": 10,
+   "external": 2,
+   "heroW": 672,
+   "heroKB": 48,
+   "kb": 1710,
+   "faq": 0,
+   "rootHow": "長い段落の8割を含む入れ物",
+   "rootTag": "DIV.article-container"
+  },
+  {
+   "label": "AIカメラ｜ドコモビジネス IoTコラム",
+   "url": "https://www.ntt.com/business/lp/iot/column/ai-camera.html",
+   "final": "https://www.ntt.com/business/lp/iot/column/ai-camera.html",
+   "status": 200,
+   "title": "AIカメラとは？できることや活用事例は？エッジ・クラウド連携による活用方法も",
+   "h1": [
+    "AIカメラとは？できることや活用事例は？エッジ・クラウド連携による活用方法も"
+   ],
+   "words": 10821,
+   "h2": 11,
+   "h3": 36,
+   "imgs": 8,
+   "tables": 2,
+   "ld": [
+    "FAQPage"
+   ],
+   "pub": null,
+   "mod": null,
+   "author": [],
+   "dateLabels": [],
+   "dateTexts": [],
+   "bread": false,
+   "ldBread": false,
+   "related": [
+    "おすすめ記事"
+   ],
+   "toc": 11,
+   "desc_len": 87,
+   "title_len": 38,
+   "internal": 2,
+   "external": 0,
+   "heroW": 1200,
+   "heroKB": 297,
+   "kb": 14481,
+   "faq": 1,
+   "rootHow": "長い段落の8割を含む入れ物",
+   "rootTag": "DIV.g-container"
+  },
+  {
+   "label": "AIカメラ｜ALSOK",
+   "url": "https://www.alsok.co.jp/corporate/recommend/ai-camera.html",
+   "final": "https://www.alsok.co.jp/corporate/recommend/ai-camera.html",
+   "status": 200,
+   "title": "AIカメラとは？導入メリットや活用事例、選び方について解説｜ALSOK",
+   "h1": [
+    "AIカメラとは？導入メリットや活用事例、選び方について解説"
+   ],
+   "words": 6632,
+   "h2": 8,
+   "h3": 9,
+   "imgs": 3,
+   "tables": 3,
+   "ld": [
+    "Organization"
+   ],
+   "pub": null,
+   "mod": null,
+   "author": [],
+   "dateLabels": [],
+   "dateTexts": [
+    "2025.10.10",
+    "2023.05.12"
+   ],
+   "bread": true,
+   "ldBread": true,
+   "related": [],
+   "toc": 17,
+   "desc_len": 112,
+   "title_len": 35,
+   "internal": 2,
+   "external": 1,
+   "heroW": 1000,
+   "heroKB": 133,
+   "kb": 3012,
+   "faq": 0,
+   "rootHow": "h1 を含む article／main",
+   "rootTag": "ARTICLE.Inner"
+  },
+  {
+   "label": "AIカメラ｜キヤノン",
+   "url": "https://canon.jp/biz/trend/nvs-ai-camera",
+   "final": "https://canon.jp/biz/trend/nvs-ai-camera",
+   "status": 200,
+   "title": "AIカメラとは？機能やできること、工場・製造業での活用事例｜ビジネストレンド｜法人｜キヤノンMJグループ",
+   "h1": [
+    "AIカメラとは？機能やできること、工場・製造業での活用事例"
+   ],
+   "words": 6826,
+   "h2": 10,
+   "h3": 14,
+   "imgs": 20,
+   "tables": 1,
+   "ld": [],
+   "pub": null,
+   "mod": null,
+   "author": [],
+   "dateLabels": [
+    "公開日"
+   ],
+   "dateTexts": [
+    "2025年9月2日"
+   ],
+   "bread": true,
+   "ldBread": false,
+   "related": [],
+   "toc": 7,
+   "desc_len": 75,
+   "title_len": 52,
+   "internal": 44,
+   "external": 0,
+   "heroW": 720,
+   "heroKB": 57,
+   "kb": 4631,
+   "faq": 0,
+   "rootHow": "長い段落の8割を含む入れ物",
+   "rootTag": "DIV.str-inner"
+  },
+  {
+   "label": "カスハラ対策の義務化｜iot.softbank.jp",
+   "url": "https://iot.softbank.jp/blog/customer-harassment-mandatory-measures/",
+   "final": "https://iot.softbank.jp/blog/customer-harassment-mandatory-measures/",
+   "status": 200,
+   "title": "カスハラ対策が2026年10月義務化！企業が進める5つの準備｜ソフトバンクのIoT Magazine｜ソフトバンクのIoT",
+   "h1": [
+    "カスハラ対策が2026年10月から義務化｜企業が準備・確認しておきたい5つのポイント"
+   ],
+   "words": 2397,
+   "h2": 5,
+   "h3": 5,
+   "imgs": 2,
+   "tables": 0,
+   "ld": [],
+   "pub": null,
+   "mod": null,
+   "author": [],
+   "dateLabels": [],
+   "dateTexts": [
+    "2026年9月30日",
+    "2026年10月1日",
+    "2026年9月29日"
+   ],
+   "bread": true,
+   "ldBread": false,
+   "related": [],
+   "toc": 5,
+   "desc_len": 114,
+   "title_len": 61,
+   "internal": 2,
+   "external": 2,
+   "heroW": 2560,
+   "heroKB": 120,
+   "kb": 3409,
+   "faq": 0,
+   "rootHow": "サイトごとの指定",
+   "rootTag": "DIV.c-blogSingle-main"
+  },
+  {
+   "label": "カスハラ対策の義務化｜SmartHR Mag.",
+   "url": "https://mag.smarthr.jp/hr/labor/kasuhara-taisakugimuka/",
+   "final": "https://mag.smarthr.jp/hr/labor/kasuhara-taisakugimuka/",
+   "status": 200,
+   "title": "【社労士解説】カスハラ対策義務化｜企業がすべき10項目と実務手順 - SmartHR Mag.",
+   "h1": [
+    "【社労士解説】カスハラ対策義務化｜企業がすべき10項目と実務手順"
+   ],
+   "words": 10571,
+   "h2": 8,
+   "h3": 19,
+   "imgs": 6,
+   "tables": 3,
+   "ld": [
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+   ],
+   "pub": "2026-08-19",
+   "mod": "2026-10-30",
+   "author": [
+    "Person"
+   ],
+   "dateLabels": [
+    "更新日",
+    "公開日"
+   ],
+   "dateTexts": [
+    "2026.10.30",
+    "2026.08.19",
+    "2026年10月1日"
+   ],
+   "bread": true,
+   "ldBread": true,
+   "related": [
+    "おすすめ記事"
+   ],
+   "toc": 0,
+   "desc_len": 94,
+   "title_len": 47,
+   "internal": 44,
+   "external": 13,
+   "heroW": 2360,
+   "heroKB": 93,
+   "kb": 2214,
+   "faq": 1,
+   "rootHow": "h1 を含む article／main",
+   "rootTag": "ARTICLE.c3s1mq_article"
+  },
+  {
+   "label": "カスハラ対策の義務化｜ドコモビジネス",
+   "url": "https://www.ntt.com/bizon/customer-harassment-policy.html",
+   "final": "https://www.ntt.com/bizon/customer-harassment-policy.html",
+   "status": 200,
+   "title": "【2026年10月施行】カスハラ対策が義務化！ ―企業は何をすべき？法改正のポイントとAI活用術― | NTT docomo Business Watch | NTTドコモビジネス 法人のお客さま",
+   "h1": [
+    "【2026年10月施行】カスハラ対策が義務化！―企業は何をすべき？法改正のポイントとAI活用術―"
+   ],
+   "words": 11261,
+   "h2": 7,
+   "h3": 12,
+   "imgs": 11,
+   "tables": 2,
+   "ld": [
+    "BreadcrumbList",
+    "Article"
+   ],
+   "pub": "2026-12-16T00:00:00+09:00",
+   "mod": "2026-12-16T00:00:00+09:00",
+   "author": [
+    "Organization"
+   ],
+   "dateLabels": [],
+   "dateTexts": [
+    "2026.12.16",
+    "2025年6月4日",
+    "2026年2月26日"
+   ],
+   "bread": true,
+   "ldBread": true,
+   "related": [
+    "あわせて読みたい記事（ハラスメント）",
+    "関連記事"
+   ],
+   "toc": 17,
+   "desc_len": 106,
+   "title_len": 98,
+   "internal": 19,
+   "external": 10,
+   "heroW": 1200,
+   "heroKB": 276,
+   "kb": 13928,
+   "faq": 0,
+   "rootHow": "h1 を含む article／main",
+   "rootTag": "ARTICLE.article-common"
+  },
+  {
+   "label": "カスハラ対策の義務化｜LINE WORKS",
+   "url": "https://line-works.com/roger/column/customer-harassment-law/",
+   "final": "https://line-works.com/roger/column/customer-harassment-law/",
+   "status": 200,
+   "title": "カスハラ対策義務化はいつから｜2026年法改正で企業が講ずべき措置をわかりやすく解説 - LINE WORKS（ラインワークス）",
+   "h1": [
+    "カスハラ対策義務化はいつから｜2026年法改正で企業が講ずべき措置をわかりやすく解説"
+   ],
+   "words": 9353,
+   "h2": 10,
+   "h3": 28,
+   "imgs": 0,
+   "tables": 3,
+   "ld": [
+    "WebPage",
+    "ImageObject",
+    "BreadcrumbList",
+    "WebSite",
+    "Organization",
+    "FAQPage"
+   ],
+   "pub": null,
+   "mod": null,
+   "author": [],
+   "dateLabels": [],
+   "dateTexts": [
+    "2026.04.16",
+    "2026年10月1日",
+    "2026年10月1日"
+   ],
+   "bread": true,
+   "ldBread": true,
+   "related": [
+    "おすすめ記事",
+    "人気記事ランキング"
+   ],
+   "toc": 10,
+   "desc_len": 253,
+   "title_len": 64,
+   "internal": 4,
+   "external": 15,
+   "heroW": null,
+   "heroKB": null,
+   "kb": 5183,
+   "faq": 1,
+   "rootHow": "h1 を含む article／main",
+   "rootTag": "ARTICLE.post-151734"
+  }
+ ]
+}

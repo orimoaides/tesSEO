@@ -1,0 +1,110 @@
+2026年12月23日に、スマホの画面設定（幅375px・密度2倍）で1回ずつ開いて測ったページ。,,,,
+,,,,
+媒体,URL,本文の文字数,先頭の画像 KB,開いた直後の重さ KB
+iot.softbank.jp,https://iot.softbank.jp/blog/lpg-delivery-planning-improvement/,4154,42,2941
+iot.softbank.jp,https://iot.softbank.jp/blog/drone-sharing-model/,3276,27,3001
+iot.softbank.jp,https://iot.softbank.jp/blog/lpg-billing-digitalization/,3256,68,3371
+iot.softbank.jp,https://iot.softbank.jp/blog/rtk-positioning-explained/,2843,473,4063
+iot.softbank.jp,https://iot.softbank.jp/blog/lte-cat1-bis-iot/,4220,482,4110
+iot.softbank.jp,https://iot.softbank.jp/blog/mobile-signal-problems-causes-solutions/,4341,110,3552
+iot.softbank.jp,https://iot.softbank.jp/blog/lpg-billing-notification-security/,4287,49,3343
+iot.softbank.jp,https://iot.softbank.jp/blog/customer-harassment-recording-evidence/,2814,209,3468
+iot.softbank.jp,https://iot.softbank.jp/blog/jc-star-solar-battery-requirements/,4246,268,3736
+iot.softbank.jp,https://iot.softbank.jp/blog/customer-harassment-fact-finding/,2411,81,3661
+iot.softbank.jp,https://iot.softbank.jp/blog/customer-harassment-mandatory-measures/,2397,120,3410
+iot.softbank.jp,https://iot.softbank.jp/blog/iot-stock-business-remote-monitoring/,5716,79,3361
+iot.softbank.jp,https://iot.softbank.jp/blog/lpg-delivery-ai-challenges/,3068,50,3280
+iot.softbank.jp,https://iot.softbank.jp/blog/iot-remote-maintenance-connectivity/,3116,235,4215
+iot.softbank.jp,https://iot.softbank.jp/blog/lpg-meter-reading-visit-cost/,2182,142,3327
+iot.softbank.jp,https://iot.softbank.jp/blog/lpg-delivery-optimization/,3247,47,3286
+iot.softbank.jp,https://iot.softbank.jp/blog/drone-disaster-response/,2208,29,3533
+iot.softbank.jp,https://iot.softbank.jp/blog/drone-license-benefits/,2697,47,3071
+iot.softbank.jp,https://iot.softbank.jp/blog/iot-sim-backup-connectivity/,5778,90,3293
+iot.softbank.jp,https://iot.softbank.jp/blog/lpg-meter-reading-efficiency/,3242,103,3370
+iot.softbank.jp,https://iot.softbank.jp/blog/drone-flight-level/,1671,296,3645
+iot.softbank.jp,https://iot.softbank.jp/blog/lpwa-connectivity-selection/,3455,311,4887
+iot.softbank.jp,https://iot.softbank.jp/blog/cloud-camera-overview/,4605,1260,6125
+iot.softbank.jp,https://iot.softbank.jp/blog/solar-monitoring-wifi-vs-cellular/,2811,1605,7733
+iot.softbank.jp,https://iot.softbank.jp/blog/iot-sim-what-is/,3080,912,6625
+iot.softbank.jp,https://iot.softbank.jp/blog/drone-license-required/,2785,902,4638
+iot.softbank.jp,https://iot.softbank.jp/blog/ai-camera-what-is/,3030,1670,6992
+SORACOM,https://blog.soracom.com/ja-jp/2026/12/22/soracom-biweekly-94/,2164,,2313
+SORACOM,https://blog.soracom.com/ja-jp/2026/12/21/sre-interview-2026/,4460,16,1776
+SORACOM,https://blog.soracom.com/ja-jp/2026/12/21/aws-reinvent-2026-iot-ai-context/,5619,93,2312
+SORACOM,https://blog.soracom.com/ja-jp/2026/12/18/recomputer-r1100-dual-module-3/,6887,67,1958
+SORACOM,https://blog.soracom.com/ja-jp/2026/12/17/recomputer-r1100-dual-module-2/,5715,67,2936
+SORACOM,https://blog.soracom.com/ja-jp/2026/12/16/recomputer-r1100-dual-module-1/,5326,67,1953
+SORACOM,https://blog.soracom.com/ja-jp/2026/12/14/soracom-architecture-center-security/,3117,,2087
+SORACOM,https://blog.soracom.com/ja-jp/2026/12/14/soracam-pro-open/,2097,40,1845
+SORACOM,https://blog.soracom.com/ja-jp/2026/12/10/physical-ai-connect-03/,2276,49,1869
+SORACOM,https://blog.soracom.com/ja-jp/2026/12/08/soracom-biweekly-93/,2008,,2138
+KDDI,https://biz.kddi.com/content/column/facility/telecom-bcp/,3361,105,4488
+KDDI,https://biz.kddi.com/content/column/smartwork/what-is-drone/,5342,121,4124
+KDDI,https://biz.kddi.com/content/column/smartwork/what-is-cyber-attack/,6311,212,4829
+KDDI,https://biz.kddi.com/content/column/facility/strategy/,4003,495,4802
+KDDI,https://biz.kddi.com/content/column/facility/project/,2307,305,4433
+KDDI,https://biz.kddi.com/content/column/facility/small-abw/,967,,4394
+KDDI,https://biz.kddi.com/content/column/smartwork/generative-ai/,4802,47,3987
+KDDI,https://biz.kddi.com/content/column/smartwork/what-is-digital/,4074,113,3974
+KDDI,https://biz.kddi.com/content/column/smartwork/what-is-smartcity/,10479,723,4943
+KDDI,https://biz.kddi.com/content/column/smb/hp-update-checkpoint/,2254,75,3867
+ドコモビジネス,https://www.ntt.com/bizon/nencho-paperless.html,15303,34,12480
+ドコモビジネス,https://www.ntt.com/bizon/ai-cyberattack.html,23835,318,13774
+ドコモビジネス,https://www.ntt.com/bizon/chat-gpt.html,24531,314,13946
+ドコモビジネス,https://www.ntt.com/bizon/claude.html,14367,132,13576
+ドコモビジネス,https://www.ntt.com/bizon/notebooklm.html,16648,110,13689
+ドコモビジネス,https://www.ntt.com/bizon/d/00330.html,7644,23,12723
+ドコモビジネス,https://www.ntt.com/bizon/ai-compare.html,11058,88,12900
+ドコモビジネス,https://www.ntt.com/bizon/copilot.html,37645,130,13683
+ドコモビジネス,https://www.ntt.com/bizon/dx/facetofacesales.html,1955,520,12906
+ドコモビジネス,https://www.ntt.com/bizon/bcp/business-continuity-planning.html,3669,87,12208
+ドコモビジネス IoTコラム,https://www.ntt.com/business/lp/iot/column/iot-sim.html,11043,,14719
+ドコモビジネス IoTコラム,https://www.ntt.com/business/lp/iot/column/iot.html,8840,24,14847
+ドコモビジネス IoTコラム,https://www.ntt.com/business/lp/iot/column/jc-star.html,5116,99,14455
+ドコモビジネス IoTコラム,https://www.ntt.com/business/lp/iot/column/iot-device.html,8519,22,14597
+ドコモビジネス IoTコラム,https://www.ntt.com/business/lp/iot/column/iot-aws.html,4675,52,14697
+ドコモビジネス IoTコラム,https://www.ntt.com/business/lp/iot/column/iot-m2m.html,5155,125,14755
+ドコモビジネス IoTコラム,https://www.ntt.com/business/lp/iot/column/iot-cloud.html,5381,43,14477
+ドコモビジネス IoTコラム,https://www.ntt.com/business/lp/iot/column/iot-equipment.html,10163,94,14555
+ドコモビジネス IoTコラム,https://www.ntt.com/business/lp/iot/column/gx.html,10953,34,14970
+ドコモビジネス IoTコラム,https://www.ntt.com/business/lp/iot/column/gateway.html,8485,64,14387
+MEEQ コラム,https://www.meeq.com/meeq/column/004.html,7637,395,6530
+MEEQ コラム,https://www.meeq.com/meeq/column/005.html,7669,687,7345
+MEEQ コラム,https://www.meeq.com/meeq/column/006.html,7757,442,5111
+MEEQ コラム,https://www.meeq.com/meeq/column/007.html,6970,783,6278
+MEEQ コラム,https://www.meeq.com/meeq/column/008.html,5491,1133,5844
+MEEQ コラム,https://www.meeq.com/meeq/column/009.html,7339,470,7953
+MEEQ コラム,https://www.meeq.com/meeq/column/010.html,8320,510,7381
+MEEQ コラム,https://www.meeq.com/meeq/column/011.html,6205,590,6834
+MEEQ コラム,https://www.meeq.com/meeq/column/012.html,5091,204,4481
+MEEQ コラム,https://www.meeq.com/meeq/column/013.html,3607,129,3678
+さくらのナレッジ,https://knowledge.sakura.ad.jp/52260/,5530,156,1802
+さくらのナレッジ,https://knowledge.sakura.ad.jp/36816/,3107,48,1704
+さくらのナレッジ,https://knowledge.sakura.ad.jp/52126/,3709,585,2516
+さくらのナレッジ,https://knowledge.sakura.ad.jp/52158/,3953,273,1914
+さくらのナレッジ,https://knowledge.sakura.ad.jp/51943/,4530,39,1687
+さくらのナレッジ,https://knowledge.sakura.ad.jp/49797/,6011,294,1944
+さくらのナレッジ,https://knowledge.sakura.ad.jp/52068/,6610,264,1915
+さくらのナレッジ,https://knowledge.sakura.ad.jp/51630/,4466,295,1963
+さくらのナレッジ,https://knowledge.sakura.ad.jp/38508/,40774,33,1740
+さくらのナレッジ,https://knowledge.sakura.ad.jp/52014/,6527,68,1713
+SmartHR Mag.,https://mag.smarthr.jp/work/well-working/ai-roudouzikan/,12093,196,2311
+SmartHR Mag.,https://mag.smarthr.jp/hr/procedure/shakaihokenryo/,14097,46,3224
+SmartHR Mag.,https://mag.smarthr.jp/work/environment/smarthr-shougaisha-koyou-torikumi-2/,6768,55,2145
+SmartHR Mag.,https://mag.smarthr.jp/work/environment/smarthr-shougaisha-koyou-torikumi-1/,9772,153,2263
+SmartHR Mag.,https://mag.smarthr.jp/hr/trouble/nencho-wasuretabaai/,9384,39,2515
+SmartHR Mag.,https://mag.smarthr.jp/hr/procedure/2027-HRtrend/,6607,93,3173
+SmartHR Mag.,https://mag.smarthr.jp/hr/labor/hr-calendar-2027/,13711,80,3179
+SmartHR Mag.,https://mag.smarthr.jp/hr/procedure/anzen-eisei-hou-kaisei/,5311,78,2160
+SmartHR Mag.,https://mag.smarthr.jp/hr-management/hr-development/daitokentaku-quota/,8044,101,2179
+SmartHR Mag.,https://mag.smarthr.jp/hr/procedure/kyuyo-shotokusha-ido-todokedesho/,7259,31,3101
+LISKUL,https://liskul.com/kaonavi-180591,14027,11,1577
+LISKUL,https://liskul.com/employee-benefits-resort-186284,10518,15,1497
+LISKUL,https://liskul.com/employee-benefits-accommodation-186267,9628,16,1496
+LISKUL,https://liskul.com/hotel-employee-benefits-186242,9880,16,1496
+LISKUL,https://liskul.com/ready-crew-183180,10801,16,1491
+LISKUL,https://liskul.com/ec-mall-comparison-164342,9155,32,2312
+LISKUL,https://liskul.com/comparison-of-store-management-system-115690,16457,34,2479
+LISKUL,https://liskul.com/etl-tool-comparison-153616,10516,33,2259
+LISKUL,https://liskul.com/cloud-storage-corp-comparison-163825,9053,35,2375
+LISKUL,https://liskul.com/manual-creation-tool-comparison-45512,10422,35,2385

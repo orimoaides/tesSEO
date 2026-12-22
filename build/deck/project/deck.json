@@ -1,0 +1,132 @@
+{
+  "v": 5,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-22T15:50:00Z"
+  },
+  "lists": "css",
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
+  "title": "SEO の課題と投稿のルール：3つの観点で調べた結果",
+  "cover": "cover",
+  "order": [
+    "cover",
+    "summary",
+    "views",
+    "roles",
+    "guide",
+    "div-design",
+    "design",
+    "d-date",
+    "date-design",
+    "d-related",
+    "d-bread",
+    "d-pager",
+    "div-template",
+    "code",
+    "c-data",
+    "c-hero",
+    "proof",
+    "hero",
+    "compare",
+    "img-pcsp",
+    "c-title",
+    "c-cat",
+    "c-pager",
+    "c-h1-home",
+    "c-h1-blog",
+    "obstacles",
+    "div-ops",
+    "ops",
+    "numbers",
+    "statement",
+    "layers",
+    "premise",
+    "div-people",
+    "rules-a",
+    "rules-b",
+    "name-title",
+    "name-file",
+    "ex-image",
+    "ex-alt",
+    "ex-title",
+    "check-a",
+    "check-b",
+    "div-wp",
+    "wp-gap",
+    "mechanisms",
+    "div-dev",
+    "accept-a",
+    "accept-b",
+    "operations",
+    "questions",
+    "consult",
+    "next",
+    "div-comp",
+    "comp-how",
+    "comp-words",
+    "comp-sum",
+    "comp-date",
+    "comp-related",
+    "comp-tag",
+    "comp-hero",
+    "comp-data",
+    "comp-volume",
+    "comp-topic",
+    "comp-speed",
+    "comp-limits",
+    "confidence",
+    "limits",
+    "sources-g",
+    "sources-wp"
+  ],
+  "sections": {
+    "s1": {
+      "description": "結論、12項目の内訳、分担（開発側・記事制作者・運営側）、この資料の読み方と言葉の対応。",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "デザイン。1枚のまとめ、直す4か所の今の画面、日付の出し方で決めること。",
+      "start": "div-design"
+    },
+    "s3": {
+      "description": "ソースコード。1枚のまとめ、足りない設定の今の画面、先頭の画像の根拠・見込み・競合比較、スマホとPCの画像の考え方、WordPress で起きやすい障害。",
+      "start": "div-template"
+    },
+    "s4": {
+      "description": "運用。1枚のまとめと、今の状態、整え方（人が守る決まりと WordPress にかける制限）。",
+      "start": "div-ops"
+    },
+    "s5": {
+      "description": "記事制作者が守る運用ルール12個、名前の決まり、公開前に確かめる22項目。",
+      "start": "div-people"
+    },
+    "s6": {
+      "description": "WordPress が標準ではやらないことと、制限に置き換えられる仕組み。",
+      "start": "div-wp"
+    },
+    "s7": {
+      "description": "開発側との連携。改修すべき点のチェックリスト、続けるための点検、開発側に確かめる質問、相談して決めること、進め方。",
+      "start": "div-dev"
+    },
+    "s8": {
+      "description": "参考：競合との比較。9つの媒体の記事107本を同じ方法で測った結果。言葉の説明、1枚のまとめ、画面で見る違い、画面に出ない違い、記事の量、同じ題材の記事、速さ、言えることと言えないこと。",
+      "start": "div-comp"
+    },
+    "s9": {
+      "description": "根拠と限界。どこまで言い切れるか、測った範囲、根拠にした Google と WordPress の公式文書の一覧。",
+      "start": "confidence"
+    }
+  },
+  "faces": {
+    "noto-sans-jp": {
+      "family": "Noto Sans JP",
+      "href": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"
+    }
+  },
+  "designSystems": []
+}

@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+build/deckbuild/out/
+build/deckbuild/page.html
+build/deckbuild/chrome-prof*/
+build/comp2/prof-*/
+build/comp2/chrome-prof*/

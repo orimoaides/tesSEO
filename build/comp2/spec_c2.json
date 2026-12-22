@@ -1,0 +1,112 @@
+[
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "date_iot",
+  "url": "https://iot.softbank.jp/blog/lte-cat1-bis-iot/",
+  "marks": [
+   {
+    "sel": ".c-blogSingle--date",
+    "label": "日付だけ。ラベルがない",
+    "fs": 14
+   }
+  ],
+  "padTop": 170
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "date_liskul",
+  "url": "https://liskul.com/iiot-140532",
+  "marks": [
+   {
+    "text": "最終更新日",
+    "label": "「最終更新日」と書いてある",
+    "place": "below",
+    "fs": 14,
+    "align": "right"
+   }
+  ],
+  "padTop": 170
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "date_smarthr",
+  "url": "https://mag.smarthr.jp/hr/labor/kasuhara-taisakugimuka/",
+  "marks": [
+   {
+    "text": "^更新日[\\s\\S]{0,20}公開日",
+    "label": "「更新日」と「公開日」の両方",
+    "place": "below",
+    "fs": 14
+   }
+  ],
+  "padTop": 170
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "rel_kddi",
+  "url": "https://biz.kddi.com/content/column/smartwork/what-is-drone/",
+  "scrollText": "^関連記事",
+  "marks": [
+   {
+    "text": "^関連記事$",
+    "label": "関連記事の欄",
+    "fs": 14,
+    "place": "below"
+   }
+  ],
+  "padTop": 50
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "rel_smarthr",
+  "url": "https://mag.smarthr.jp/hr/labor/kasuhara-taisakugimuka/",
+  "scrollText": "^おすすめ記事",
+  "marks": [
+   {
+    "text": "^おすすめ記事$",
+    "label": "おすすめ記事の欄",
+    "fs": 14,
+    "place": "below"
+   }
+  ],
+  "padTop": 50
+ },
+ {
+  "width": 375,
+  "height": 812,
+  "dsf": 2,
+  "mobile": true,
+  "clipH": 480,
+  "wait": 3000,
+  "name": "rel_iot_plain",
+  "url": "https://iot.softbank.jp/blog/lte-cat1-bis-iot/",
+  "scrollSel": ".c-blogSingle-pagination",
+  "padTop": 60,
+  "probe": "JSON.stringify((()=>{const e=document.querySelector('.c-blogSingle-pagination');const r=e.getBoundingClientRect();return {y:r.top+scrollY,h:r.height,bg:getComputedStyle(e).backgroundColor,pbg:getComputedStyle(e.parentElement).backgroundColor,color:getComputedStyle(e.querySelector('a')||e).color}})())"
+ }
+]
