@@ -1,6 +1,6 @@
 # 不足点の全一覧
 
-> **この文書は作成時点（2026年12月22日）のままです。** あとの測り直しで変わった点は [docs/limits.md](../docs/limits.md) の「訂正の履歴」にあります。いちばん新しい内容は `deliverables/` の PDF と [docs/slides_text.md](../docs/slides_text.md) です。文中の「*Image: …*」は元の文書にあった画像の位置で、同じ画面は PDF と `build/deckbuild/img/` にあります。
+> **この文書は作成時点（2026年12月22日）のままです。** あとの測り直しで変わった点は [docs/limits.md](../docs/limits.md) の「訂正の履歴」にあります。いちばん新しい内容は `deliverables/` の PDF と [docs/slides_text.md](../docs/slides_text.md) です。
 
 
 iot.softbank.jp で Google の公式文書に照らして不足している点は30項目あり、うち23項目は優先順位表の10項目のどれかに含まれる。残り7項目は影響の小さい追加の指摘である。計測日は2026年12月22日、対象はサイトマップ上の全56ページ（記事27本）。

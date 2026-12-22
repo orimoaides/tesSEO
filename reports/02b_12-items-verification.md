@@ -1,6 +1,6 @@
 # 「SEO改善のまとめ」12項目の裏取り
 
-> **この文書は作成時点（2026年12月22日）のままです。** あとの測り直しで変わった点は [docs/limits.md](../docs/limits.md) の「訂正の履歴」にあります。いちばん新しい内容は `deliverables/` の PDF と [docs/slides_text.md](../docs/slides_text.md) です。文中の「*Image: …*」は元の文書にあった画像の位置で、同じ画面は PDF と `build/deckbuild/img/` にあります。
+> **この文書は作成時点（2026年12月22日）のままです。** あとの測り直しで変わった点は [docs/limits.md](../docs/limits.md) の「訂正の履歴」にあります。いちばん新しい内容は `deliverables/` の PDF と [docs/slides_text.md](../docs/slides_text.md) です。
 
 
 「SEO改善のまとめ」の12項目は、12項目とも2026年12月22日の実測と一致した。数字の直しは5番の1か所で、「約9秒」は2回の計測で9.9秒と10.7秒だった。
